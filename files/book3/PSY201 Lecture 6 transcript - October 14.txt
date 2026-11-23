@@ -1,0 +1,27 @@
+Lecture 6 transcript: Sleep and memory consolidation
+PSY201 Memory and Cognition · Bay Colony University (fictional) · Fall 2026 · Prof. Rebecca Lindgren
+Recorded Wednesday, October 14, 2026
+
+[00:00] Professor Lindgren: OK, let's get started. Last week we talked about the three stages of memory: encoding, consolidation, and retrieval. Today is all about the middle one, consolidation, and one thing that seems to help it, which is sleep. Quick show of hands: who slept less than six hours last night? … Right. Keep that in mind.
+
+[01:10] Professor Lindgren: First, a quick recap of sleep stages. Over a night you go through four to six cycles, each about ninety minutes. Each cycle has non-REM sleep, stages N1, N2, and N3, and REM sleep. N3 is slow-wave sleep, the deepest stage, and you get most of it early in the night. REM sleep, with the vivid dreams, gets longer toward the morning.
+
+[03:05] Professor Lindgren: So does sleep help memory? The oldest well-known study is from 1924, by Jenkins and Dallenbach. They found people forgot less over a period of sleep than over the same time awake. Modern studies use the same logic. You learn something, say a list of word pairs, then one group sleeps and another stays awake for the same number of hours, and then we test everyone. On average, the sleep group remembers more.
+
+[05:20] Professor Lindgren: How big is the effect? A 2021 meta-analysis by Berres and Erdfelder pulled together a lot of these experiments and found a real benefit of moderate size for episodic memory. Moderate. Not magic. And it depended on how memory was tested.
+
+[07:00] Professor Lindgren: Why would sleep help? The most influential account is active systems consolidation. Diekelmann and Born set it out in a 2010 review. The idea is that during slow-wave sleep, new memories held by the hippocampus are reactivated, replayed if you like, and that replay gradually moves them into longer-term storage in the neocortex. And sleep may do more than protect a memory. It may reorganize it, so you extract the gist or see connections you didn't see before.
+
+[09:40] Professor Lindgren: You'll see a neat rule in some textbooks: slow-wave sleep is for facts, REM sleep is for skills and emotions. Treat that as a rough rule, not a law. The evidence is messier.
+
+[10:30] Student (Marco): So if a study doesn't find a sleep effect, does that mean it's wrong?
+
+[10:45] Professor Lindgren: Good question. Not necessarily. Cordi and Rasch wrote a paper in 2021 asking exactly how robust these sleep benefits are. Several well-known findings didn't replicate, or only showed up under particular conditions. Their conclusion was that effects may be smaller and more task-dependent than we thought, and that the field needs more replications. So the effect is real, but be careful with the headlines.
+
+[12:30] Professor Lindgren: Now, students. In 2019, Okano and colleagues gave Fitbits to students in an introductory chemistry class at MIT and tracked their sleep for the whole semester. 88 students completed the study. Students who slept longer, more consistently, and with better quality tended to get better grades. Together, the sleep measures accounted for roughly a quarter of the differences in their scores.
+
+[14:15] Professor Lindgren: Two catches. One: it's correlational. Stress, motivation, or workload could affect both sleep and grades. Two, and I love this one: sleep the night before an exam didn't predict the score. Sleep over the previous month did. So the all-nighter doesn't help, but one early night won't rescue you either.
+
+[15:30] Student (Ava): Would that work for an essay topic? Whether students who sleep more remember more?
+
+[15:40] Professor Lindgren: Yes, if you focus it. Look at studies from 2020 onward, and make sure you cover where researchers disagree. I'll send the reading list by email tonight. Right, for next week: correlation and p-values. Bring a calculator.
