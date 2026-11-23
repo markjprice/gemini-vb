@@ -1,0 +1,19 @@
+First Name,Last Name,Nickname,Organization Name,Birthday,Notes,Labels,E-mail 1 - Label,E-mail 1 - Value,Phone 1 - Label,Phone 1 - Value,Address 1 - Label,Address 1 - Formatted,Relation 1 - Label,Relation 1 - Value
+Tom,Novak,,,1971-06-02,Dana's husband,Family,Home,tom.novak@example.com,Mobile,(614) 555-0101,,,Spouse,Dana Novak
+Ava,Novak,,,2006-09-21,"Daughter, at university in Boston",Family,Home,ava.novak@example.edu,Mobile,(614) 555-0102,,,Mother,Dana Novak
+Leo,Novak,,,2011-02-11,Son. Vegetarian. Plays soccer and swims.,Family,Home,leo.novak@example.com,Mobile,(614) 555-0103,,,Mother,Dana Novak
+Walt,Novak,Grandpa Walt,,1952-06-12,Tom's father. Lives with us.,Family,Home,walt.novak@example.com,Mobile,(614) 555-0104,,,,
+Frank,Hale,Dad,,1948-11-12,Dana's dad,Family,Home,frank.hale@example.net,Mobile,(614) 555-0105,,,,
+Greg,Hale,,,1975-03-08,Dana's brother,Family,Home,greg.hale@example.net,Mobile,(614) 555-0106,,,,
+Marta,Kowal,,,1969-07-27,Cousin. Organizing the summer reunion.,Family,Home,marta.kowal@example.org,Mobile,(614) 555-0107,,,,
+Funmi,Adebayo,,Funmi's Kitchen,1974-12-09,Friend. Book club. Runs Funmi's Kitchen (bakery and catering).,Friends,Home,funmi.adebayo@example.com,Mobile,(614) 555-0108,,,,
+Chidi,Adebayo,,,1972-01-19,Funmi's husband,Friends,Home,chidi.adebayo@example.com,Mobile,(614) 555-0109,,,,
+Sam,Patel,Sam (work),Hartwell & Co,,Colleague in the Insights team,Work,Work,sam.patel@example.com,Work,(614) 555-0110,,,,
+Sam,Reyes,Sam (neighbor),,,Neighbor at number 14,Friends,Home,sam.reyes@example.net,Mobile,(614) 555-0111,,,,
+Helen,Park,Helen (boss),Hartwell & Co,,"Dana's manager, Insights team",Work,Work,helen.park@example.com,Work,(614) 555-0113,,,,
+Jordan,Vang,,Hartwell & Co,,"Data analyst, Insights team",Work,Work,jordan.vang@example.com,Work,(614) 555-0114,,,,
+Greta,Lindqvist,Babysitter,,,Babysitter. Available weekday evenings.,,Home,greta.lindqvist@example.com,Mobile,(614) 555-0112,,,,
+Mike,Brennan,Plumber,Brennan Plumbing & Heating,,Fixed the water heater in Aug 2024,,Work,office@brennan-plumbing.example,Mobile,(614) 555-0158,,,,
+,,,Northside Animal Clinic,,Vet for Biscuit (dog),,Work,front-desk@northside-vet.example,Work,(614) 555-0171,,,,
+,,,Maple Grove Dental,,Dr. Imani Brooks,,Work,appointments@maplegrovedental.example,Work,(614) 555-0163,Work,"455 Maple Grove Ave, Suite 200, Columbus, OH",,
+,,,Lincoln High School,,Leo's school – front office,,Work,office@lincolnhigh.example,Work,(614) 555-0190,,,,
