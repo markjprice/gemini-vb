@@ -1,0 +1,381 @@
+order_id,order_date,region,sales_rep,customer,product,category,units,unit_price_gbp,revenue_gbp,type
+KC-1011,2026-10-01,North,Callum Reid,Tyne Cook Shop,Gift Card,Gifts,31,25,775,Sale
+KC-1041,2026-10-01,North,Callum Reid,Pennine Gifts,Kestrel Espresso Pro,Machines,2,449,898,Sale
+KC-1145,2026-10-01,Midlands,Ellie Marsh,Severn Cookware,Beans Subscription (3 months),Coffee,25,54,1350,Sale
+KC-1014,2026-10-02,North,Callum Reid,Pennine Gifts,Kestrel Espresso Pro,Machines,3,449,1347,Sale
+KC-1015,2026-10-02,North,Priya Shah,Moorside Kitchenware,Gift Card,Gifts,24,25,600,Sale
+KC-1023,2026-10-02,North,Priya Shah,York Barista Supplies,Kestrel Espresso Pro,Machines,4,449,1796,Sale
+KC-1245,2026-10-02,South,Josh Bennett,Kentish Kitchen Co,Cleaning Tablets,Care,55,9,495,Sale
+KC-1250,2026-10-02,South,Hannah Lewis,Cotswold Cook Shop,Cleaning Tablets,Care,13,9,117,Sale
+KC-1024,2026-10-03,North,Callum Reid,Moorside Kitchenware,Gift Card,Gifts,31,25,775,Sale
+KC-1149,2026-10-03,Midlands,Ellie Marsh,Trent Valley Homes,Cleaning Tablets,Care,39,9,351,Sale
+KC-1163,2026-10-03,Midlands,Tom Okafor,Malvern Gift House,Barista Starter Kit,Kits,15,89,1335,Sale
+KC-1240,2026-10-03,South,Hannah Lewis,Exeter Espresso Supplies,Barista Starter Kit,Kits,7,89,623,Sale
+KC-1244,2026-10-03,South,Josh Bennett,Brighton Brew Bar,Cleaning Tablets,Care,14,9,126,Sale
+KC-1020,2026-10-04,North,Priya Shah,Moorside Kitchenware,Kestrel Home Grinder,Machines,4,129,516,Sale
+KC-1142,2026-10-04,Midlands,Ellie Marsh,Malvern Gift House,Gift Card,Gifts,23,25,575,Sale
+KC-1264,2026-10-04,South,Josh Bennett,Kentish Kitchen Co,Travel Mug,Accessories,26,18,468,Sale
+KC-1021,2026-10-05,North,Priya Shah,Moorside Kitchenware,Gift Card,Gifts,19,25,475,Sale
+KC-1141,2026-10-05,Midlands,Tom Okafor,Brum Bean Co,Gift Card,Gifts,23,25,575,Sale
+KC-1232,2026-10-05,South,Josh Bennett,Cotswold Cook Shop,Barista Starter Kit,Kits,11,89,979,Sale
+KC-1234,2026-10-05,South,Hannah Lewis,Solent Home & Garden,Beans Subscription (3 months),Coffee,25,54,1350,Sale
+KC-1139,2026-10-06,Midlands,Tom Okafor,Trent Valley Homes,Travel Mug,Accessories,11,18,198,Sale
+KC-1246,2026-10-06,South,Hannah Lewis,Cotswold Cook Shop,Kestrel Espresso Pro,Machines,5,449,2245,Sale
+KC-1252,2026-10-06,South,Josh Bennett,Exeter Espresso Supplies,Pour-Over Set,Kits,9,39,351,Sale
+KC-1037,2026-10-07,North,Priya Shah,Tyne Cook Shop,Kestrel Espresso Pro,Machines,5,449,2245,Sale
+KC-1152,2026-10-07,Midlands,Tom Okafor,Peak District Pantry,Cleaning Tablets,Care,47,9,423,Sale
+KC-1167,2026-10-07,Midlands,Ellie Marsh,Severn Cookware,Beans Subscription (3 months),Coffee,6,54,324,Sale
+KC-1239,2026-10-07,South,Hannah Lewis,Solent Home & Garden,Descaler Pack,Care,59,12,708,Sale
+KC-1243,2026-10-07,South,Hannah Lewis,Solent Home & Garden,Gift Card,Gifts,13,25,325,Sale
+KC-1251,2026-10-07,South,Josh Bennett,Cotswold Cook Shop,Kestrel Espresso Pro,Machines,4,449,1796,Sale
+KC-1266,2026-10-07,South,Hannah Lewis,Exeter Espresso Supplies,Descaler Pack,Care,50,12,600,Sale
+KC-1269,2026-10-07,South,Josh Bennett,Solent Home & Garden,Descaler Pack,Care,48,12,576,Sale
+KC-1036,2026-10-08,North,Priya Shah,Tyne Cook Shop,Kestrel Espresso Pro,Machines,3,449,1347,Sale
+KC-1151,2026-10-08,Midlands,Tom Okafor,Peak District Pantry,Beans Subscription (3 months),Coffee,4,54,216,Sale
+KC-1270,2026-10-08,South,Hannah Lewis,Thames Gift Emporium,Beans Subscription (3 months),Coffee,16,54,864,Sale
+KC-1156,2026-10-09,Midlands,Ellie Marsh,Peak District Pantry,Barista Starter Kit,Kits,9,89,801,Sale
+KC-1019,2026-10-10,North,Callum Reid,York Barista Supplies,Cleaning Tablets,Care,59,9,531,Sale
+KC-1143,2026-10-10,Midlands,Tom Okafor,Severn Cookware,Barista Starter Kit,Kits,6,89,534,Sale
+KC-1162,2026-10-10,Midlands,Tom Okafor,Trent Valley Homes,Pour-Over Set,Kits,10,39,390,Sale
+KC-1227,2026-10-10,South,Josh Bennett,Kentish Kitchen Co,Kestrel Home Grinder,Machines,5,129,645,Sale
+KC-1241,2026-10-10,South,Josh Bennett,Brighton Brew Bar,Cleaning Tablets,Care,13,9,117,Sale
+KC-1132,2026-10-11,Midlands,Ellie Marsh,Severn Cookware,Cleaning Tablets,Care,19,9,171,Sale
+KC-1135,2026-10-11,Midlands,Ellie Marsh,Brum Bean Co,Kestrel Espresso Pro,Machines,3,449,1347,Sale
+KC-1138,2026-10-11,Midlands,Ellie Marsh,Peak District Pantry,Cleaning Tablets,Care,17,9,153,Sale
+KC-1263,2026-10-11,South,Hannah Lewis,Exeter Espresso Supplies,Kestrel Espresso Pro,Machines,6,449,2694,Sale
+KC-1002,2026-10-12,North,Priya Shah,Moorside Kitchenware,Kestrel Espresso Pro,Machines,1,449,449,Sale
+KC-1030,2026-10-12,North,Callum Reid,York Barista Supplies,Barista Starter Kit,Kits,10,89,890,Sale
+KC-1231,2026-10-12,South,Hannah Lewis,Solent Home & Garden,Kestrel Espresso Pro,Machines,6,449,2694,Sale
+KC-1374,2026-10-12,North,Priya Shah,Moorside Kitchenware,Kestrel Home Grinder,Machines,-4,129,-516,Return
+KC-1009,2026-10-13,North,Callum Reid,Tyne Cook Shop,Kestrel Home Grinder,Machines,5,129,645,Sale
+KC-1017,2026-10-13,North,Priya Shah,Pennine Gifts,Pour-Over Set,Kits,12,39,468,Sale
+KC-1042,2026-10-13,North,Priya Shah,Tyne Cook Shop,Milk Frother,Accessories,9,59,531,Sale
+KC-1146,2026-10-13,Midlands,Tom Okafor,Peak District Pantry,Gift Card,Gifts,15,25,375,Sale
+KC-1257,2026-10-13,South,Hannah Lewis,Kentish Kitchen Co,Kestrel Espresso Pro,Machines,2,449,898,Sale
+KC-1012,2026-10-14,North,Callum Reid,Moorside Kitchenware,Milk Frother,Accessories,12,59,708,Sale
+KC-1033,2026-10-14,North,Callum Reid,Tyne Cook Shop,Gift Card,Gifts,31,25,775,Sale
+KC-1038,2026-10-14,North,Priya Shah,Tyne Cook Shop,Beans Subscription (3 months),Coffee,16,54,864,Sale
+KC-1040,2026-10-14,North,Priya Shah,Pennine Gifts,Barista Starter Kit,Kits,8,89,712,Sale
+KC-1160,2026-10-14,Midlands,Tom Okafor,Severn Cookware,Barista Starter Kit,Kits,6,89,534,Sale
+KC-1253,2026-10-14,South,Hannah Lewis,Solent Home & Garden,Kestrel Home Grinder,Machines,7,129,903,Sale
+KC-1267,2026-10-14,South,Hannah Lewis,Solent Home & Garden,Travel Mug,Accessories,31,18,558,Sale
+KC-1010,2026-10-15,North,Callum Reid,Pennine Gifts,Beans Subscription (3 months),Coffee,8,54,432,Sale
+KC-1031,2026-10-15,North,Priya Shah,Tyne Cook Shop,Descaler Pack,Care,31,12,372,Sale
+KC-1133,2026-10-15,Midlands,Ellie Marsh,Peak District Pantry,Kestrel Home Grinder,Machines,9,129,1161,Sale
+KC-1161,2026-10-15,Midlands,Ellie Marsh,Peak District Pantry,Travel Mug,Accessories,27,18,486,Sale
+KC-1016,2026-10-16,North,Callum Reid,Lakeland Lane Interiors,Gift Card,Gifts,33,25,825,Sale
+KC-1026,2026-10-16,North,Callum Reid,York Barista Supplies,Descaler Pack,Care,19,12,228,Sale
+KC-1039,2026-10-16,North,Callum Reid,Moorside Kitchenware,Gift Card,Gifts,18,25,450,Sale
+KC-1154,2026-10-16,Midlands,Ellie Marsh,Peak District Pantry,Kestrel Espresso Pro,Machines,4,449,1796,Sale
+KC-1233,2026-10-16,South,Josh Bennett,Thames Gift Emporium,Gift Card,Gifts,5,25,125,Sale
+KC-1237,2026-10-16,South,Hannah Lewis,Kentish Kitchen Co,Kestrel Home Grinder,Machines,5,129,645,Sale
+KC-1259,2026-10-16,South,Josh Bennett,Cotswold Cook Shop,Cleaning Tablets,Care,20,9,180,Sale
+KC-1025,2026-10-17,North,Priya Shah,Moorside Kitchenware,Beans Subscription (3 months),Coffee,22,54,1188,Sale
+KC-1164,2026-10-17,Midlands,Ellie Marsh,Peak District Pantry,Pour-Over Set,Kits,14,39,546,Sale
+KC-1001,2026-10-18,North,Callum Reid,Pennine Gifts,Barista Starter Kit,Kits,3,89,267,Sale
+KC-1008,2026-10-18,North,Priya Shah,Harrogate Home Store,Cleaning Tablets,Care,59,9,531,Sale
+KC-1032,2026-10-18,North,Callum Reid,Pennine Gifts,Gift Card,Gifts,11,25,275,Sale
+KC-1147,2026-10-18,Midlands,Tom Okafor,Malvern Gift House,Pour-Over Set,Kits,15,39,585,Sale
+KC-1229,2026-10-18,South,Josh Bennett,Kentish Kitchen Co,Cleaning Tablets,Care,15,9,135,Sale
+KC-1247,2026-10-18,South,Hannah Lewis,Kentish Kitchen Co,Beans Subscription (3 months),Coffee,25,54,1350,Sale
+KC-1258,2026-10-18,South,Josh Bennett,Thames Gift Emporium,Pour-Over Set,Kits,18,39,702,Sale
+KC-1028,2026-10-19,North,Callum Reid,Pennine Gifts,Pour-Over Set,Kits,15,39,585,Sale
+KC-1148,2026-10-19,Midlands,Tom Okafor,Malvern Gift House,Beans Subscription (3 months),Coffee,16,54,864,Sale
+KC-1159,2026-10-19,Midlands,Tom Okafor,Severn Cookware,Kestrel Espresso Pro,Machines,3,449,1347,Sale
+KC-1228,2026-10-19,South,Josh Bennett,Cotswold Cook Shop,Kestrel Home Grinder,Machines,3,129,387,Sale
+KC-1236,2026-10-19,South,Hannah Lewis,Solent Home & Garden,Descaler Pack,Care,57,12,684,Sale
+KC-1006,2026-10-20,North,Priya Shah,Moorside Kitchenware,Beans Subscription (3 months),Coffee,8,54,432,Sale
+KC-1238,2026-10-20,South,Hannah Lewis,Kentish Kitchen Co,Descaler Pack,Care,48,12,576,Sale
+KC-1376,2026-10-20,South,Josh Bennett,Cotswold Cook Shop,Kestrel Espresso Pro,Machines,-1,449,-449,Return
+KC-1379,2026-10-20,South,Hannah Lewis,Cotswold Cook Shop,Kestrel Espresso Pro,Machines,-1,449,-449,Return
+KC-1027,2026-10-21,North,Callum Reid,Lakeland Lane Interiors,Kestrel Espresso Pro,Machines,5,449,2245,Sale
+KC-1150,2026-10-21,Midlands,Tom Okafor,Brum Bean Co,Gift Card,Gifts,15,25,375,Sale
+KC-1155,2026-10-21,Midlands,Tom Okafor,Trent Valley Homes,Gift Card,Gifts,36,25,900,Sale
+KC-1242,2026-10-21,South,Josh Bennett,Brighton Brew Bar,Kestrel Espresso Pro,Machines,4,449,1796,Sale
+KC-1272,2026-10-21,South,Josh Bennett,Thames Gift Emporium,Descaler Pack,Care,24,12,288,Sale
+KC-1165,2026-10-22,Midlands,Tom Okafor,Peak District Pantry,Barista Starter Kit,Kits,10,89,890,Sale
+KC-1230,2026-10-22,South,Josh Bennett,Brighton Brew Bar,Beans Subscription (3 months),Coffee,7,54,378,Sale
+KC-1255,2026-10-22,South,Hannah Lewis,Exeter Espresso Supplies,Barista Starter Kit,Kits,7,89,623,Sale
+KC-1377,2026-10-22,South,Hannah Lewis,Solent Home & Garden,Kestrel Espresso Pro,Machines,-4,449,-1796,Return
+KC-1004,2026-10-23,North,Callum Reid,Tyne Cook Shop,Kestrel Espresso Pro,Machines,2,449,898,Sale
+KC-1018,2026-10-23,North,Callum Reid,Pennine Gifts,Gift Card,Gifts,15,25,375,Sale
+KC-1035,2026-10-23,North,Callum Reid,York Barista Supplies,Kestrel Home Grinder,Machines,3,129,387,Sale
+KC-1131,2026-10-23,Midlands,Tom Okafor,Malvern Gift House,Milk Frother,Accessories,4,59,236,Sale
+KC-1153,2026-10-23,Midlands,Tom Okafor,Severn Cookware,Kestrel Home Grinder,Machines,5,129,645,Sale
+KC-1254,2026-10-23,South,Hannah Lewis,Exeter Espresso Supplies,Milk Frother,Accessories,14,59,826,Sale
+KC-1022,2026-10-24,North,Callum Reid,Tyne Cook Shop,Kestrel Home Grinder,Machines,6,129,774,Sale
+KC-1144,2026-10-24,Midlands,Ellie Marsh,Trent Valley Homes,Barista Starter Kit,Kits,3,89,267,Sale
+KC-1261,2026-10-24,South,Hannah Lewis,Kentish Kitchen Co,Pour-Over Set,Kits,9,39,351,Sale
+KC-1262,2026-10-24,South,Josh Bennett,Brighton Brew Bar,Kestrel Home Grinder,Machines,5,129,645,Sale
+KC-1380,2026-10-24,South,Hannah Lewis,Kentish Kitchen Co,Kestrel Espresso Pro,Machines,-2,449,-898,Return
+KC-1134,2026-10-25,Midlands,Ellie Marsh,Brum Bean Co,Gift Card,Gifts,36,25,900,Sale
+KC-1249,2026-10-25,South,Josh Bennett,Exeter Espresso Supplies,Barista Starter Kit,Kits,13,89,1157,Sale
+KC-1007,2026-10-26,North,Priya Shah,York Barista Supplies,Pour-Over Set,Kits,12,39,468,Sale
+KC-1136,2026-10-26,Midlands,Ellie Marsh,Malvern Gift House,Kestrel Home Grinder,Machines,2,129,258,Sale
+KC-1137,2026-10-26,Midlands,Tom Okafor,Severn Cookware,Beans Subscription (3 months),Coffee,6,54,324,Sale
+KC-1166,2026-10-26,Midlands,Tom Okafor,Brum Bean Co,Pour-Over Set,Kits,8,39,312,Sale
+KC-1248,2026-10-26,South,Josh Bennett,Exeter Espresso Supplies,Gift Card,Gifts,17,25,425,Sale
+KC-1260,2026-10-26,South,Josh Bennett,Kentish Kitchen Co,Pour-Over Set,Kits,17,39,663,Sale
+KC-1265,2026-10-26,South,Hannah Lewis,Cotswold Cook Shop,Gift Card,Gifts,26,25,650,Sale
+KC-1029,2026-10-27,North,Callum Reid,Moorside Kitchenware,Beans Subscription (3 months),Coffee,22,54,1188,Sale
+KC-1158,2026-10-27,Midlands,Ellie Marsh,Brum Bean Co,Beans Subscription (3 months),Coffee,15,54,810,Sale
+KC-1168,2026-10-27,Midlands,Tom Okafor,Severn Cookware,Beans Subscription (3 months),Coffee,4,54,216,Sale
+KC-1157,2026-10-28,Midlands,Tom Okafor,Severn Cookware,Pour-Over Set,Kits,9,39,351,Sale
+KC-1235,2026-10-28,South,Josh Bennett,Exeter Espresso Supplies,Kestrel Home Grinder,Machines,7,129,903,Sale
+KC-1268,2026-10-28,South,Josh Bennett,Brighton Brew Bar,Gift Card,Gifts,23,25,575,Sale
+KC-1013,2026-10-29,North,Priya Shah,Lakeland Lane Interiors,Milk Frother,Accessories,12,59,708,Sale
+KC-1003,2026-10-30,North,Callum Reid,Pennine Gifts,Descaler Pack,Care,24,12,288,Sale
+KC-1005,2026-10-30,North,Priya Shah,Moorside Kitchenware,Gift Card,Gifts,11,25,275,Sale
+KC-1256,2026-10-30,South,Hannah Lewis,Brighton Brew Bar,Kestrel Home Grinder,Machines,8,129,1032,Sale
+KC-1034,2026-10-31,North,Priya Shah,Pennine Gifts,Kestrel Espresso Pro,Machines,6,449,2694,Sale
+KC-1140,2026-10-31,Midlands,Ellie Marsh,Malvern Gift House,Gift Card,Gifts,27,25,675,Sale
+KC-1271,2026-10-31,South,Hannah Lewis,Exeter Espresso Supplies,Descaler Pack,Care,58,12,696,Sale
+KC-1068,2026-11-01,North,Priya Shah,Harrogate Home Store,Kestrel Home Grinder,Machines,3,129,387,Sale
+KC-1172,2026-11-01,Midlands,Tom Okafor,Trent Valley Homes,Pour-Over Set,Kits,3,39,117,Sale
+KC-1193,2026-11-01,Midlands,Ellie Marsh,Severn Cookware,Beans Subscription (3 months),Coffee,22,54,1188,Sale
+KC-1200,2026-11-01,Midlands,Ellie Marsh,Trent Valley Homes,Beans Subscription (3 months),Coffee,18,54,972,Sale
+KC-1313,2026-11-01,South,Josh Bennett,Kentish Kitchen Co,Descaler Pack,Care,41,12,492,Sale
+KC-1057,2026-11-02,North,Priya Shah,Tyne Cook Shop,Pour-Over Set,Kits,11,39,429,Sale
+KC-1076,2026-11-02,North,Priya Shah,York Barista Supplies,Pour-Over Set,Kits,7,39,273,Sale
+KC-1274,2026-11-02,South,Josh Bennett,Exeter Espresso Supplies,Pour-Over Set,Kits,7,39,273,Sale
+KC-1317,2026-11-02,South,Hannah Lewis,Thames Gift Emporium,Travel Mug,Accessories,18,18,324,Sale
+KC-1378,2026-11-02,South,Josh Bennett,Brighton Brew Bar,Kestrel Espresso Pro,Machines,-3,449,-1347,Return
+KC-1048,2026-11-03,North,Callum Reid,York Barista Supplies,Cleaning Tablets,Care,21,9,189,Sale
+KC-1066,2026-11-03,North,Priya Shah,Pennine Gifts,Travel Mug,Accessories,14,18,252,Sale
+KC-1073,2026-11-03,North,Priya Shah,Lakeland Lane Interiors,Kestrel Home Grinder,Machines,10,129,1290,Sale
+KC-1171,2026-11-03,Midlands,Ellie Marsh,Peak District Pantry,Milk Frother,Accessories,16,59,944,Sale
+KC-1056,2026-11-04,North,Priya Shah,Lakeland Lane Interiors,Barista Starter Kit,Kits,6,89,534,Sale
+KC-1204,2026-11-04,Midlands,Ellie Marsh,Severn Cookware,Kestrel Home Grinder,Machines,2,129,258,Sale
+KC-1273,2026-11-04,South,Josh Bennett,Solent Home & Garden,Milk Frother,Accessories,15,59,885,Sale
+KC-1283,2026-11-04,South,Josh Bennett,Solent Home & Garden,Travel Mug,Accessories,36,18,648,Sale
+KC-1303,2026-11-04,South,Hannah Lewis,Thames Gift Emporium,Kestrel Espresso Pro,Machines,2,449,898,Sale
+KC-1310,2026-11-04,South,Josh Bennett,Cotswold Cook Shop,Milk Frother,Accessories,9,59,531,Sale
+KC-1314,2026-11-04,South,Josh Bennett,Thames Gift Emporium,Pour-Over Set,Kits,11,39,429,Sale
+KC-1054,2026-11-05,North,Callum Reid,Harrogate Home Store,Travel Mug,Accessories,41,18,738,Sale
+KC-1060,2026-11-05,North,Callum Reid,Tyne Cook Shop,Beans Subscription (3 months),Coffee,17,54,918,Sale
+KC-1174,2026-11-05,Midlands,Ellie Marsh,Malvern Gift House,Kestrel Espresso Pro,Machines,2,449,898,Sale
+KC-1177,2026-11-05,Midlands,Tom Okafor,Brum Bean Co,Kestrel Home Grinder,Machines,9,129,1161,Sale
+KC-1278,2026-11-05,South,Hannah Lewis,Kentish Kitchen Co,Kestrel Home Grinder,Machines,6,129,774,Sale
+KC-1288,2026-11-05,South,Hannah Lewis,Cotswold Cook Shop,Descaler Pack,Care,56,12,672,Sale
+KC-1301,2026-11-05,South,Josh Bennett,Brighton Brew Bar,Travel Mug,Accessories,37,18,666,Sale
+KC-1302,2026-11-05,South,Josh Bennett,Solent Home & Garden,Barista Starter Kit,Kits,4,89,356,Sale
+KC-1287,2026-11-06,South,Hannah Lewis,Thames Gift Emporium,Pour-Over Set,Kits,10,39,390,Sale
+KC-1047,2026-11-07,North,Callum Reid,Moorside Kitchenware,Cleaning Tablets,Care,31,9,279,Sale
+KC-1195,2026-11-07,Midlands,Tom Okafor,Trent Valley Homes,Gift Card,Gifts,31,25,775,Sale
+KC-1197,2026-11-07,Midlands,Ellie Marsh,Severn Cookware,Gift Card,Gifts,24,25,600,Sale
+KC-1293,2026-11-07,South,Hannah Lewis,Cotswold Cook Shop,Descaler Pack,Care,45,12,540,Sale
+KC-1305,2026-11-07,South,Hannah Lewis,Thames Gift Emporium,Gift Card,Gifts,33,25,825,Sale
+KC-1050,2026-11-08,North,Priya Shah,Harrogate Home Store,Milk Frother,Accessories,8,59,472,Sale
+KC-1190,2026-11-08,Midlands,Ellie Marsh,Trent Valley Homes,Kestrel Home Grinder,Machines,2,129,258,Sale
+KC-1294,2026-11-08,South,Josh Bennett,Thames Gift Emporium,Travel Mug,Accessories,24,18,432,Sale
+KC-1308,2026-11-08,South,Hannah Lewis,Kentish Kitchen Co,Cleaning Tablets,Care,58,9,522,Sale
+KC-1045,2026-11-09,North,Priya Shah,Moorside Kitchenware,Barista Starter Kit,Kits,13,89,1157,Sale
+KC-1072,2026-11-09,North,Priya Shah,Lakeland Lane Interiors,Milk Frother,Accessories,5,59,295,Sale
+KC-1170,2026-11-09,Midlands,Ellie Marsh,Malvern Gift House,Beans Subscription (3 months),Coffee,20,54,1080,Sale
+KC-1290,2026-11-09,South,Hannah Lewis,Thames Gift Emporium,Travel Mug,Accessories,47,18,846,Sale
+KC-1284,2026-11-10,South,Josh Bennett,Brighton Brew Bar,Kestrel Home Grinder,Machines,5,129,645,Sale
+KC-1053,2026-11-11,North,Priya Shah,York Barista Supplies,Kestrel Espresso Pro,Machines,1,449,449,Sale
+KC-1074,2026-11-11,North,Priya Shah,Moorside Kitchenware,Milk Frother,Accessories,4,59,236,Sale
+KC-1203,2026-11-11,Midlands,Ellie Marsh,Malvern Gift House,Descaler Pack,Care,39,12,468,Sale
+KC-1295,2026-11-11,South,Hannah Lewis,Exeter Espresso Supplies,Beans Subscription (3 months),Coffee,4,54,216,Sale
+KC-1300,2026-11-11,South,Josh Bennett,Solent Home & Garden,Descaler Pack,Care,16,12,192,Sale
+KC-1375,2026-11-11,Midlands,Tom Okafor,Brum Bean Co,Kestrel Home Grinder,Machines,-3,129,-387,Return
+KC-1070,2026-11-12,North,Priya Shah,Tyne Cook Shop,Barista Starter Kit,Kits,15,89,1335,Sale
+KC-1082,2026-11-12,North,Callum Reid,York Barista Supplies,Kestrel Home Grinder,Machines,6,129,774,Sale
+KC-1176,2026-11-12,Midlands,Ellie Marsh,Malvern Gift House,Pour-Over Set,Kits,9,39,351,Sale
+KC-1286,2026-11-12,South,Josh Bennett,Brighton Brew Bar,Kestrel Espresso Pro,Machines,4,449,1796,Sale
+KC-1297,2026-11-12,South,Hannah Lewis,Exeter Espresso Supplies,Descaler Pack,Care,17,12,204,Sale
+KC-1178,2026-11-13,Midlands,Tom Okafor,Trent Valley Homes,Barista Starter Kit,Kits,7,89,623,Sale
+KC-1189,2026-11-13,Midlands,Tom Okafor,Malvern Gift House,Kestrel Home Grinder,Machines,7,129,903,Sale
+KC-1279,2026-11-13,South,Hannah Lewis,Solent Home & Garden,Travel Mug,Accessories,38,18,684,Sale
+KC-1184,2026-11-14,Midlands,Tom Okafor,Trent Valley Homes,Gift Card,Gifts,31,25,775,Sale
+KC-1186,2026-11-14,Midlands,Tom Okafor,Severn Cookware,Gift Card,Gifts,23,25,575,Sale
+KC-1187,2026-11-14,Midlands,Tom Okafor,Brum Bean Co,Kestrel Espresso Pro,Machines,6,449,2694,Sale
+KC-1196,2026-11-14,Midlands,Ellie Marsh,Brum Bean Co,Travel Mug,Accessories,19,18,342,Sale
+KC-1285,2026-11-14,South,Hannah Lewis,Cotswold Cook Shop,Milk Frother,Accessories,6,59,354,Sale
+KC-1067,2026-11-15,North,Priya Shah,Moorside Kitchenware,Kestrel Home Grinder,Machines,4,129,516,Sale
+KC-1181,2026-11-15,Midlands,Ellie Marsh,Peak District Pantry,Barista Starter Kit,Kits,4,89,356,Sale
+KC-1315,2026-11-15,South,Josh Bennett,Exeter Espresso Supplies,Kestrel Home Grinder,Machines,3,129,387,Sale
+KC-1373,2026-11-15,North,Priya Shah,Moorside Kitchenware,Barista Starter Kit,Kits,-6,89,-534,Return
+KC-1198,2026-11-16,Midlands,Ellie Marsh,Trent Valley Homes,Barista Starter Kit,Kits,7,89,623,Sale
+KC-1059,2026-11-17,North,Callum Reid,Tyne Cook Shop,Gift Card,Gifts,32,25,800,Sale
+KC-1061,2026-11-17,North,Callum Reid,Harrogate Home Store,Pour-Over Set,Kits,15,39,585,Sale
+KC-1075,2026-11-17,North,Priya Shah,Harrogate Home Store,Beans Subscription (3 months),Coffee,8,54,432,Sale
+KC-1080,2026-11-17,North,Priya Shah,York Barista Supplies,Kestrel Espresso Pro,Machines,3,449,1347,Sale
+KC-1173,2026-11-17,Midlands,Tom Okafor,Trent Valley Homes,Gift Card,Gifts,13,25,325,Sale
+KC-1275,2026-11-17,South,Hannah Lewis,Cotswold Cook Shop,Travel Mug,Accessories,24,18,432,Sale
+KC-1276,2026-11-17,South,Hannah Lewis,Brighton Brew Bar,Barista Starter Kit,Kits,7,89,623,Sale
+KC-1304,2026-11-17,South,Hannah Lewis,Kentish Kitchen Co,Pour-Over Set,Kits,10,39,390,Sale
+KC-1046,2026-11-18,North,Priya Shah,Moorside Kitchenware,Gift Card,Gifts,31,25,775,Sale
+KC-1058,2026-11-18,North,Priya Shah,Tyne Cook Shop,Descaler Pack,Care,44,12,528,Sale
+KC-1063,2026-11-18,North,Priya Shah,Lakeland Lane Interiors,Barista Starter Kit,Kits,11,89,979,Sale
+KC-1169,2026-11-18,Midlands,Tom Okafor,Trent Valley Homes,Kestrel Home Grinder,Machines,6,129,774,Sale
+KC-1185,2026-11-18,Midlands,Ellie Marsh,Malvern Gift House,Kestrel Espresso Pro,Machines,5,449,2245,Sale
+KC-1289,2026-11-19,South,Josh Bennett,Brighton Brew Bar,Gift Card,Gifts,6,25,150,Sale
+KC-1306,2026-11-19,South,Hannah Lewis,Brighton Brew Bar,Barista Starter Kit,Kits,6,89,534,Sale
+KC-1309,2026-11-19,South,Hannah Lewis,Cotswold Cook Shop,Beans Subscription (3 months),Coffee,5,54,270,Sale
+KC-1316,2026-11-19,South,Hannah Lewis,Kentish Kitchen Co,Barista Starter Kit,Kits,10,89,890,Sale
+KC-1051,2026-11-20,North,Callum Reid,Moorside Kitchenware,Beans Subscription (3 months),Coffee,13,54,702,Sale
+KC-1199,2026-11-20,Midlands,Tom Okafor,Peak District Pantry,Kestrel Espresso Pro,Machines,2,449,898,Sale
+KC-1307,2026-11-20,South,Josh Bennett,Solent Home & Garden,Travel Mug,Accessories,22,18,396,Sale
+KC-1064,2026-11-21,North,Priya Shah,York Barista Supplies,Gift Card,Gifts,14,25,350,Sale
+KC-1069,2026-11-21,North,Callum Reid,York Barista Supplies,Beans Subscription (3 months),Coffee,14,54,756,Sale
+KC-1079,2026-11-21,North,Priya Shah,York Barista Supplies,Beans Subscription (3 months),Coffee,14,54,756,Sale
+KC-1182,2026-11-21,Midlands,Tom Okafor,Trent Valley Homes,Barista Starter Kit,Kits,3,89,267,Sale
+KC-1183,2026-11-21,Midlands,Ellie Marsh,Trent Valley Homes,Gift Card,Gifts,23,25,575,Sale
+KC-1188,2026-11-21,Midlands,Tom Okafor,Malvern Gift House,Kestrel Home Grinder,Machines,8,129,1032,Sale
+KC-1277,2026-11-21,South,Josh Bennett,Thames Gift Emporium,Kestrel Home Grinder,Machines,2,129,258,Sale
+KC-1296,2026-11-21,South,Hannah Lewis,Brighton Brew Bar,Kestrel Espresso Pro,Machines,4,449,1796,Sale
+KC-1318,2026-11-21,South,Hannah Lewis,Thames Gift Emporium,Gift Card,Gifts,33,25,825,Sale
+KC-1081,2026-11-22,North,Callum Reid,Moorside Kitchenware,Beans Subscription (3 months),Coffee,16,54,864,Sale
+KC-1192,2026-11-22,Midlands,Ellie Marsh,Peak District Pantry,Barista Starter Kit,Kits,5,89,445,Sale
+KC-1291,2026-11-22,South,Josh Bennett,Thames Gift Emporium,Descaler Pack,Care,60,12,720,Sale
+KC-1049,2026-11-23,North,Callum Reid,Lakeland Lane Interiors,Pour-Over Set,Kits,5,39,195,Sale
+KC-1077,2026-11-23,North,Callum Reid,Pennine Gifts,Beans Subscription (3 months),Coffee,20,54,1080,Sale
+KC-1299,2026-11-23,South,Hannah Lewis,Cotswold Cook Shop,Barista Starter Kit,Kits,8,89,712,Sale
+KC-1191,2026-11-24,Midlands,Tom Okafor,Severn Cookware,Gift Card,Gifts,33,25,825,Sale
+KC-1298,2026-11-24,South,Hannah Lewis,Kentish Kitchen Co,Beans Subscription (3 months),Coffee,21,54,1134,Sale
+KC-1078,2026-11-25,North,Priya Shah,Pennine Gifts,Pour-Over Set,Kits,12,39,468,Sale
+KC-1179,2026-11-25,Midlands,Tom Okafor,Malvern Gift House,Pour-Over Set,Kits,18,39,702,Sale
+KC-1180,2026-11-25,Midlands,Tom Okafor,Trent Valley Homes,Kestrel Home Grinder,Machines,8,129,1032,Sale
+KC-1292,2026-11-25,South,Hannah Lewis,Exeter Espresso Supplies,Kestrel Home Grinder,Machines,7,129,903,Sale
+KC-1312,2026-11-25,South,Josh Bennett,Cotswold Cook Shop,Kestrel Espresso Pro,Machines,2,449,898,Sale
+KC-1055,2026-11-26,North,Callum Reid,York Barista Supplies,Descaler Pack,Care,13,12,156,Sale
+KC-1175,2026-11-26,Midlands,Tom Okafor,Brum Bean Co,Descaler Pack,Care,52,12,624,Sale
+KC-1280,2026-11-27,South,Hannah Lewis,Kentish Kitchen Co,Kestrel Home Grinder,Machines,3,129,387,Sale
+KC-1281,2026-11-27,South,Hannah Lewis,Cotswold Cook Shop,Beans Subscription (3 months),Coffee,22,54,1188,Sale
+KC-1044,2026-11-28,North,Callum Reid,Pennine Gifts,Kestrel Espresso Pro,Machines,2,449,898,Sale
+KC-1065,2026-11-28,North,Callum Reid,York Barista Supplies,Descaler Pack,Care,56,12,672,Sale
+KC-1201,2026-11-28,Midlands,Ellie Marsh,Malvern Gift House,Gift Card,Gifts,17,25,425,Sale
+KC-1202,2026-11-28,Midlands,Ellie Marsh,Brum Bean Co,Beans Subscription (3 months),Coffee,20,54,1080,Sale
+KC-1052,2026-11-29,North,Priya Shah,Lakeland Lane Interiors,Cleaning Tablets,Care,33,9,297,Sale
+KC-1071,2026-11-29,North,Callum Reid,Tyne Cook Shop,Travel Mug,Accessories,34,18,612,Sale
+KC-1194,2026-11-29,Midlands,Ellie Marsh,Trent Valley Homes,Descaler Pack,Care,36,12,432,Sale
+KC-1311,2026-11-29,South,Hannah Lewis,Solent Home & Garden,Kestrel Espresso Pro,Machines,2,449,898,Sale
+KC-1043,2026-11-30,North,Priya Shah,York Barista Supplies,Pour-Over Set,Kits,8,39,312,Sale
+KC-1062,2026-11-30,North,Priya Shah,York Barista Supplies,Travel Mug,Accessories,10,18,180,Sale
+KC-1282,2026-11-30,South,Hannah Lewis,Kentish Kitchen Co,Travel Mug,Accessories,43,18,774,Sale
+KC-1103,2026-12-01,North,Callum Reid,Lakeland Lane Interiors,Milk Frother,Accessories,8,59,472,Sale
+KC-1105,2026-12-01,North,Priya Shah,Moorside Kitchenware,Gift Card,Gifts,11,25,275,Sale
+KC-1109,2026-12-01,North,Callum Reid,Tyne Cook Shop,Beans Subscription (3 months),Coffee,7,54,378,Sale
+KC-1205,2026-12-01,Midlands,Ellie Marsh,Brum Bean Co,Barista Starter Kit,Kits,12,89,1068,Sale
+KC-1215,2026-12-01,Midlands,Ellie Marsh,Severn Cookware,Barista Starter Kit,Kits,12,89,1068,Sale
+KC-1342,2026-12-01,South,Hannah Lewis,Cotswold Cook Shop,Cleaning Tablets,Care,15,9,135,Sale
+KC-1090,2026-12-02,North,Priya Shah,Tyne Cook Shop,Kestrel Espresso Pro,Machines,4,449,1796,Sale
+KC-1102,2026-12-02,North,Callum Reid,Pennine Gifts,Gift Card,Gifts,27,25,675,Sale
+KC-1122,2026-12-02,North,Callum Reid,Tyne Cook Shop,Travel Mug,Accessories,36,18,648,Sale
+KC-1209,2026-12-02,Midlands,Tom Okafor,Severn Cookware,Travel Mug,Accessories,41,18,738,Sale
+KC-1216,2026-12-02,Midlands,Tom Okafor,Trent Valley Homes,Pour-Over Set,Kits,15,39,585,Sale
+KC-1114,2026-12-03,North,Callum Reid,Tyne Cook Shop,Gift Card,Gifts,43,25,1075,Sale
+KC-1116,2026-12-03,North,Priya Shah,Harrogate Home Store,Barista Starter Kit,Kits,14,89,1246,Sale
+KC-1117,2026-12-03,North,Callum Reid,Harrogate Home Store,Milk Frother,Accessories,5,59,295,Sale
+KC-1336,2026-12-03,South,Hannah Lewis,Kentish Kitchen Co,Milk Frother,Accessories,6,59,354,Sale
+KC-1369,2026-12-03,South,Hannah Lewis,Solent Home & Garden,Kestrel Espresso Pro,Machines,4,449,1796,Sale
+KC-1370,2026-12-03,South,Josh Bennett,Brighton Brew Bar,Milk Frother,Accessories,11,59,649,Sale
+KC-1119,2026-12-04,North,Callum Reid,Tyne Cook Shop,Beans Subscription (3 months),Coffee,7,54,378,Sale
+KC-1214,2026-12-04,Midlands,Tom Okafor,Malvern Gift House,Barista Starter Kit,Kits,10,89,890,Sale
+KC-1217,2026-12-04,Midlands,Ellie Marsh,Brum Bean Co,Travel Mug,Accessories,41,18,738,Sale
+KC-1223,2026-12-04,Midlands,Tom Okafor,Peak District Pantry,Beans Subscription (3 months),Coffee,20,54,1080,Sale
+KC-1106,2026-12-05,North,Priya Shah,Lakeland Lane Interiors,Travel Mug,Accessories,64,18,1152,Sale
+KC-1207,2026-12-05,Midlands,Ellie Marsh,Brum Bean Co,Gift Card,Gifts,25,25,625,Sale
+KC-1218,2026-12-05,Midlands,Tom Okafor,Severn Cookware,Kestrel Espresso Pro,Machines,2,449,898,Sale
+KC-1325,2026-12-05,South,Hannah Lewis,Kentish Kitchen Co,Beans Subscription (3 months),Coffee,23,54,1242,Sale
+KC-1093,2026-12-06,North,Priya Shah,Pennine Gifts,Milk Frother,Accessories,3,59,177,Sale
+KC-1095,2026-12-06,North,Priya Shah,Moorside Kitchenware,Cleaning Tablets,Care,57,9,513,Sale
+KC-1096,2026-12-06,North,Priya Shah,Pennine Gifts,Travel Mug,Accessories,67,18,1206,Sale
+KC-1111,2026-12-06,North,Callum Reid,Moorside Kitchenware,Cleaning Tablets,Care,60,9,540,Sale
+KC-1206,2026-12-06,Midlands,Ellie Marsh,Trent Valley Homes,Gift Card,Gifts,32,25,800,Sale
+KC-1208,2026-12-06,Midlands,Ellie Marsh,Severn Cookware,Milk Frother,Accessories,14,59,826,Sale
+KC-1326,2026-12-06,South,Hannah Lewis,Cotswold Cook Shop,Gift Card,Gifts,28,25,700,Sale
+KC-1340,2026-12-06,South,Josh Bennett,Exeter Espresso Supplies,Travel Mug,Accessories,24,18,432,Sale
+KC-1341,2026-12-06,South,Hannah Lewis,Exeter Espresso Supplies,Beans Subscription (3 months),Coffee,20,54,1080,Sale
+KC-1213,2026-12-07,Midlands,Ellie Marsh,Peak District Pantry,Barista Starter Kit,Kits,15,89,1335,Sale
+KC-1226,2026-12-07,Midlands,Ellie Marsh,Trent Valley Homes,Beans Subscription (3 months),Coffee,24,54,1296,Sale
+KC-1089,2026-12-08,North,Callum Reid,Lakeland Lane Interiors,Kestrel Home Grinder,Machines,9,129,1161,Sale
+KC-1130,2026-12-08,North,Callum Reid,Pennine Gifts,Pour-Over Set,Kits,15,39,585,Sale
+KC-1327,2026-12-08,South,Hannah Lewis,Thames Gift Emporium,Gift Card,Gifts,19,25,475,Sale
+KC-1357,2026-12-08,South,Josh Bennett,Exeter Espresso Supplies,Milk Frother,Accessories,6,59,354,Sale
+KC-1322,2026-12-09,South,Hannah Lewis,Thames Gift Emporium,Kestrel Espresso Pro,Machines,2,449,898,Sale
+KC-1343,2026-12-09,South,Hannah Lewis,Thames Gift Emporium,Pour-Over Set,Kits,3,39,117,Sale
+KC-1363,2026-12-09,South,Hannah Lewis,Exeter Espresso Supplies,Kestrel Espresso Pro,Machines,1,449,449,Sale
+KC-1097,2026-12-10,North,Priya Shah,Lakeland Lane Interiors,Kestrel Home Grinder,Machines,7,129,903,Sale
+KC-1330,2026-12-10,South,Hannah Lewis,Cotswold Cook Shop,Pour-Over Set,Kits,3,39,117,Sale
+KC-1088,2026-12-11,North,Priya Shah,York Barista Supplies,Kestrel Espresso Pro,Machines,6,449,2694,Sale
+KC-1094,2026-12-11,North,Callum Reid,Lakeland Lane Interiors,Kestrel Espresso Pro,Machines,2,449,898,Sale
+KC-1110,2026-12-12,North,Callum Reid,Tyne Cook Shop,Kestrel Espresso Pro,Machines,3,449,1347,Sale
+KC-1123,2026-12-12,North,Callum Reid,Moorside Kitchenware,Kestrel Home Grinder,Machines,8,129,1032,Sale
+KC-1126,2026-12-12,North,Callum Reid,Harrogate Home Store,Beans Subscription (3 months),Coffee,13,54,702,Sale
+KC-1335,2026-12-12,South,Hannah Lewis,Brighton Brew Bar,Milk Frother,Accessories,3,59,177,Sale
+KC-1346,2026-12-12,South,Hannah Lewis,Cotswold Cook Shop,Barista Starter Kit,Kits,4,89,356,Sale
+KC-1365,2026-12-12,South,Josh Bennett,Kentish Kitchen Co,Cleaning Tablets,Care,36,9,324,Sale
+KC-1085,2026-12-13,North,Callum Reid,Pennine Gifts,Milk Frother,Accessories,12,59,708,Sale
+KC-1360,2026-12-13,South,Josh Bennett,Brighton Brew Bar,Gift Card,Gifts,12,25,300,Sale
+KC-1361,2026-12-13,South,Josh Bennett,Thames Gift Emporium,Beans Subscription (3 months),Coffee,25,54,1350,Sale
+KC-1362,2026-12-13,South,Hannah Lewis,Cotswold Cook Shop,Descaler Pack,Care,25,12,300,Sale
+KC-1364,2026-12-13,South,Hannah Lewis,Exeter Espresso Supplies,Beans Subscription (3 months),Coffee,19,54,1026,Sale
+KC-1371,2026-12-13,South,Josh Bennett,Brighton Brew Bar,Beans Subscription (3 months),Coffee,8,54,432,Sale
+KC-1349,2026-12-14,South,Josh Bennett,Exeter Espresso Supplies,Kestrel Espresso Pro,Machines,6,449,2694,Sale
+KC-1118,2026-12-15,North,Callum Reid,Moorside Kitchenware,Kestrel Espresso Pro,Machines,5,449,2245,Sale
+KC-1334,2026-12-15,South,Josh Bennett,Brighton Brew Bar,Pour-Over Set,Kits,5,39,195,Sale
+KC-1337,2026-12-15,South,Hannah Lewis,Brighton Brew Bar,Gift Card,Gifts,14,25,350,Sale
+KC-1345,2026-12-15,South,Hannah Lewis,Brighton Brew Bar,Cleaning Tablets,Care,44,9,396,Sale
+KC-1324,2026-12-16,South,Josh Bennett,Brighton Brew Bar,Kestrel Espresso Pro,Machines,5,449,2245,Sale
+KC-1344,2026-12-16,South,Josh Bennett,Exeter Espresso Supplies,Barista Starter Kit,Kits,4,89,356,Sale
+KC-1350,2026-12-16,South,Josh Bennett,Solent Home & Garden,Descaler Pack,Care,34,12,408,Sale
+KC-1359,2026-12-16,South,Josh Bennett,Cotswold Cook Shop,Kestrel Espresso Pro,Machines,2,449,898,Sale
+KC-1113,2026-12-17,North,Priya Shah,Tyne Cook Shop,Gift Card,Gifts,32,25,800,Sale
+KC-1321,2026-12-17,South,Josh Bennett,Exeter Espresso Supplies,Kestrel Home Grinder,Machines,3,129,387,Sale
+KC-1332,2026-12-17,South,Josh Bennett,Kentish Kitchen Co,Kestrel Espresso Pro,Machines,1,449,449,Sale
+KC-1339,2026-12-17,South,Hannah Lewis,Cotswold Cook Shop,Milk Frother,Accessories,5,59,295,Sale
+KC-1355,2026-12-17,South,Josh Bennett,Exeter Espresso Supplies,Beans Subscription (3 months),Coffee,4,54,216,Sale
+KC-1366,2026-12-17,South,Josh Bennett,Kentish Kitchen Co,Cleaning Tablets,Care,56,9,504,Sale
+KC-1372,2026-12-17,South,Josh Bennett,Exeter Espresso Supplies,Kestrel Home Grinder,Machines,10,129,1290,Sale
+KC-1124,2026-12-18,North,Priya Shah,York Barista Supplies,Kestrel Espresso Pro,Machines,3,449,1347,Sale
+KC-1356,2026-12-18,South,Hannah Lewis,Brighton Brew Bar,Beans Subscription (3 months),Coffee,4,54,216,Sale
+KC-1108,2026-12-19,North,Callum Reid,Lakeland Lane Interiors,Pour-Over Set,Kits,11,39,429,Sale
+KC-1328,2026-12-19,South,Josh Bennett,Exeter Espresso Supplies,Kestrel Home Grinder,Machines,3,129,387,Sale
+KC-1210,2026-12-20,Midlands,Ellie Marsh,Malvern Gift House,Milk Frother,Accessories,3,59,177,Sale
+KC-1211,2026-12-20,Midlands,Tom Okafor,Severn Cookware,Gift Card,Gifts,59,25,1475,Sale
+KC-1212,2026-12-20,Midlands,Tom Okafor,Brum Bean Co,Barista Starter Kit,Kits,10,89,890,Sale
+KC-1107,2026-12-21,North,Priya Shah,Tyne Cook Shop,Kestrel Espresso Pro,Machines,6,449,2694,Sale
+KC-1115,2026-12-21,North,Priya Shah,Pennine Gifts,Milk Frother,Accessories,16,59,944,Sale
+KC-1120,2026-12-21,North,Priya Shah,Moorside Kitchenware,Gift Card,Gifts,60,25,1500,Sale
+KC-1128,2026-12-21,North,Priya Shah,Tyne Cook Shop,Kestrel Espresso Pro,Machines,5,449,2245,Sale
+KC-1222,2026-12-21,Midlands,Tom Okafor,Severn Cookware,Pour-Over Set,Kits,6,39,234,Sale
+KC-1225,2026-12-21,Midlands,Ellie Marsh,Peak District Pantry,Descaler Pack,Care,24,12,288,Sale
+KC-1358,2026-12-21,South,Hannah Lewis,Exeter Espresso Supplies,Pour-Over Set,Kits,10,39,390,Sale
+KC-1219,2026-12-22,Midlands,Ellie Marsh,Trent Valley Homes,Milk Frother,Accessories,10,59,590,Sale
+KC-1320,2026-12-22,South,Josh Bennett,Exeter Espresso Supplies,Gift Card,Gifts,57,25,1425,Sale
+KC-1333,2026-12-22,South,Josh Bennett,Cotswold Cook Shop,Travel Mug,Accessories,38,18,684,Sale
+KC-1083,2026-12-23,North,Priya Shah,Lakeland Lane Interiors,Barista Starter Kit,Kits,11,89,979,Sale
+KC-1084,2026-12-23,North,Priya Shah,Lakeland Lane Interiors,Gift Card,Gifts,64,25,1600,Sale
+KC-1086,2026-12-23,North,Priya Shah,Tyne Cook Shop,Gift Card,Gifts,40,25,1000,Sale
+KC-1087,2026-12-23,North,Priya Shah,Moorside Kitchenware,Kestrel Home Grinder,Machines,8,129,1032,Sale
+KC-1091,2026-12-23,North,Priya Shah,Lakeland Lane Interiors,Cleaning Tablets,Care,51,9,459,Sale
+KC-1092,2026-12-23,North,Priya Shah,York Barista Supplies,Descaler Pack,Care,15,12,180,Sale
+KC-1098,2026-12-23,North,Callum Reid,Pennine Gifts,Pour-Over Set,Kits,3,39,117,Sale
+KC-1099,2026-12-23,North,Callum Reid,Lakeland Lane Interiors,Travel Mug,Accessories,75,18,1350,Sale
+KC-1100,2026-12-23,North,Priya Shah,Harrogate Home Store,Beans Subscription (3 months),Coffee,12,54,648,Sale
+KC-1101,2026-12-23,North,Priya Shah,Lakeland Lane Interiors,Gift Card,Gifts,44,25,1100,Sale
+KC-1104,2026-12-23,North,Priya Shah,Lakeland Lane Interiors,Gift Card,Gifts,28,25,700,Sale
+KC-1112,2026-12-23,North,Callum Reid,Moorside Kitchenware,Kestrel Espresso Pro,Machines,3,449,1347,Sale
+KC-1121,2026-12-23,North,Callum Reid,Tyne Cook Shop,Beans Subscription (3 months),Coffee,7,54,378,Sale
+KC-1125,2026-12-23,North,Priya Shah,Harrogate Home Store,Travel Mug,Accessories,22,18,396,Sale
+KC-1127,2026-12-23,North,Callum Reid,Lakeland Lane Interiors,Kestrel Home Grinder,Machines,6,129,774,Sale
+KC-1129,2026-12-23,North,Callum Reid,York Barista Supplies,Gift Card,Gifts,57,25,1425,Sale
+KC-1220,2026-12-23,Midlands,Tom Okafor,Brum Bean Co,Gift Card,Gifts,30,25,750,Sale
+KC-1221,2026-12-23,Midlands,Ellie Marsh,Trent Valley Homes,Barista Starter Kit,Kits,12,89,1068,Sale
+KC-1224,2026-12-23,Midlands,Ellie Marsh,Peak District Pantry,Kestrel Espresso Pro,Machines,3,449,1347,Sale
+KC-1319,2026-12-23,South,Hannah Lewis,Solent Home & Garden,Beans Subscription (3 months),Coffee,19,54,1026,Sale
+KC-1323,2026-12-23,South,Josh Bennett,Exeter Espresso Supplies,Descaler Pack,Care,47,12,564,Sale
+KC-1329,2026-12-23,South,Josh Bennett,Kentish Kitchen Co,Kestrel Espresso Pro,Machines,3,449,1347,Sale
+KC-1331,2026-12-23,South,Josh Bennett,Kentish Kitchen Co,Pour-Over Set,Kits,14,39,546,Sale
+KC-1338,2026-12-23,South,Hannah Lewis,Kentish Kitchen Co,Kestrel Home Grinder,Machines,2,129,258,Sale
+KC-1347,2026-12-23,South,Hannah Lewis,Exeter Espresso Supplies,Gift Card,Gifts,60,25,1500,Sale
+KC-1348,2026-12-23,South,Hannah Lewis,Thames Gift Emporium,Cleaning Tablets,Care,16,9,144,Sale
+KC-1351,2026-12-23,South,Josh Bennett,Thames Gift Emporium,Beans Subscription (3 months),Coffee,14,54,756,Sale
+KC-1352,2026-12-23,South,Hannah Lewis,Exeter Espresso Supplies,Kestrel Espresso Pro,Machines,6,449,2694,Sale
+KC-1353,2026-12-23,South,Josh Bennett,Thames Gift Emporium,Travel Mug,Accessories,65,18,1170,Sale
+KC-1354,2026-12-23,South,Hannah Lewis,Exeter Espresso Supplies,Kestrel Home Grinder,Machines,5,129,645,Sale
+KC-1367,2026-12-23,South,Josh Bennett,Exeter Espresso Supplies,Milk Frother,Accessories,13,59,767,Sale
+KC-1368,2026-12-23,South,Josh Bennett,Thames Gift Emporium,Kestrel Espresso Pro,Machines,4,449,1796,Sale
