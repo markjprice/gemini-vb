@@ -34,7 +34,7 @@ In this chapter, we will cover the following topics:
 You can download the sample files for this chapter from the book's GitHub
 repository:
 
-https://github.com/markjprice/google-gemini-vb/tree/main/files/book2/2-16-swarm
+https://github.com/markjprice/gemini-vb/tree/main/files/book2/2-16-swarm
 
 The folder contains customer survey responses from four shops of a fictional
 bike company called Larkspur Bikes, a brief that describes what the swarm must
@@ -115,7 +115,7 @@ and then combine the results.
 
 ### Preparing the folder
 
-1. Download the `ch2.16-swarm` folder from the book's GitHub repository, and
+1. Download the `2-16-swarm` folder from the book's GitHub repository, and
    save it on your computer, for example in your `Documents` folder.
 2. Open the folder and look at `brief.md`. It describes what each shop summary
    and the final report must contain. Writing a brief like this before you
@@ -126,7 +126,7 @@ and then combine the results.
 ### Starting the swarm
 
 1. Start the Antigravity App, and start a new conversation in the
-   `ch2.16-swarm` folder.
+   `2-16-swarm` folder.
 2. In the prompt box, type `/swarm`, and then press **Tab** to insert the
    command.
 3. Paste Prompt 1 from `prompts.md`, and then send it:
@@ -281,7 +281,7 @@ Swarms aren't only for creating files. You can also use one to investigate
 several questions at the same time, with workers that only read files and
 post their answers on the board.
 
-1. Start a new conversation in the `ch2.16-swarm` folder.
+1. Start a new conversation in the `2-16-swarm` folder.
 2. Type `/swarm`, press **Tab**, and then paste Prompt 4 from `prompts.md`:
 
 ```
