@@ -34,7 +34,7 @@ In this chapter, we will cover the following topics:
 You can download the sample files for this chapter from the book's GitHub
 repository:
 
-https://github.com/markjprice/google-gemini-vb/tree/main/files/book2/ch2.16-swarm
+https://github.com/markjprice/google-gemini-vb/tree/main/files/book2/2-16-swarm
 
 The folder contains customer survey responses from four shops of a fictional
 bike company called Larkspur Bikes, a brief that describes what the swarm must
