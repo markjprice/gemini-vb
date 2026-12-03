@@ -1,307 +1,363 @@
 # Google Gemini Visual Bible glossary
 
-This glossary explains about 60 of the terms used most often in *Google Gemini Visual Bible*, from the *Introduction* through *Book 3*. Each term has one paragraph, and the terms are in alphabetical order. The short glossary in the Introduction gives quick definitions. This version adds the reasons behind each term and points you to the place in the volume where you use it.
+This glossary explains about 80 of the terms used most often in *Google Gemini Visual Bible*, from the *Introduction* through *Book 3*. Each term has one paragraph, and the terms are in alphabetical order. The short glossary in the Introduction gives quick definitions. This version adds the reasons behind each term and points you to the chapter where you use it.
+
+Google renames products often. Where a name changed while this volume was being written, the entry gives the old name too, so you can recognize it in older guides and videos.
 
 ## A
 
-### Accessibility
-
-Accessibility means making things usable by people with disabilities, whether the disability affects sight, hearing, movement, speech, or understanding. AI helps in several ways: it can describe photos aloud, turn speech into text, read text in a natural voice, and simplify complicated writing. Screen readers such as VoiceOver on Apple devices and TalkBack on Android now use AI to describe pictures and buttons that have no text label. These tools make mistakes, so check any description that you depend on. Chapter 5.10 covers accessibility in detail.
-
 ### Agent
 
-An agent is an AI that can take actions for you, such as browsing websites, filling in forms, sending messages, or making purchases, usually after you give it permission. An ordinary assistant answers a question and stops. An agent works through several steps toward a goal and may act in your accounts while you are away. Because an agent can change things outside the chat, give it a small first task, limit what it can access, and approve actions that send, buy, publish, or delete. Chapter 4.8 introduces agents, and Book 6 explains how to use them safely.
+An agent is an AI that works through several steps toward a goal and can take actions for you, such as opening an app, filling in a form, creating a file, or sending a message. An ordinary chat answers a question and stops. Because an agent can change things outside the chat, give it a small first task, limit what it can reach, and confirm anything it sends, books, buys, or deletes. This volume uses four kinds: Gemini Intelligence acting in your phone's apps (Chapter 1.5), Workspace Studio agents (Chapter 2.9), Gemini Task (Chapter 2.14), and Google Antigravity (Chapter 2.15).
 
-### AI (artificial intelligence)
+### AI Mode
 
-AI is the name for computer systems that do tasks which usually need human thinking, such as understanding language, recognizing pictures, or making recommendations. The term covers many methods, from the spam filter in your email to the assistants in this volume. AI doesn't think or understand the way a person does. It finds patterns in large amounts of data and uses them to produce a result. Chapter 1.1 explains what AI is and where you already use it.
+AI Mode is a tab in Google Search for longer questions and conversations. It searches the web more widely than an AI Overview, writes an answer with links to its sources, and lets you ask follow-up questions without repeating yourself. AI Mode can also use your notebooks from Gemini Notebook and, if you allow it, your Personal Intelligence. Chapter 3.1 shows you how to use it and how to check its sources.
 
-### AI companion
+### AI Overview
 
-An AI companion is a chatbot designed to act as a friend, a partner, or a character, with a name, a personality, and often a memory of past conversations. Some people find companions comforting, especially when they feel lonely. Companion apps are designed to keep people talking, and they can collect very personal information. Parents should know which companion apps their children use and talk with them about how the apps work. Chapter 5.4 covers companions in the context of family life.
+An AI Overview is a short AI-written answer that appears at the top of some Google Search results, with links to the pages it summarizes. Google decides when to show one, so you can't turn it on for a particular search, but you can scroll past it to the usual results. An AI Overview can combine facts from different pages into a statement that none of them made, so open a source before you rely on it. Chapter 3.1 explains AI Overviews.
 
 ### Alt text
 
-Alt text is a short written description of a picture, read aloud by a screen reader for people who can't see the image. Good alt text describes the parts of the picture that matter in context, not every detail. An assistant can draft alt text for a photo, a chart, or a slide in seconds. Read each draft and correct it, because the assistant may miss what the picture is meant to show. Chapter 5.10 and the chapters on slides and websites use alt text.
+Alt text is a short written description of an image or chart, read aloud by a screen reader for people who can't see it. Gemini can draft alt text for a slide image or a chart in a few seconds. Read each draft and correct it, because Gemini may describe what's in the picture without saying what it's meant to show. Chapter 2.5 includes alt text in its accessibility checks for presentations.
 
 ### Ambient AI
 
-Ambient AI is built into the devices and services you already use, with access to your own messages, files, and calendar. It can help without you opening a separate app. Siri AI on Apple devices, Gemini Intelligence on Android, and Copilot inside Microsoft 365 are the examples this volume uses. Ambient AI is convenient because it already knows your context, and for the same reason you need to check what it can see. The Introduction compares ambient AI with destination AI.
+Ambient AI is built into the devices and services you already use, with permission to look at your own messages, files, and calendar, so it can help without you opening a separate app. Gemini is ambient AI when it works inside Android, your Pixel Watch, Gmail, Docs, and Google Search. It's convenient because it already knows your context, and for the same reason you should check what it can see. The Introduction compares ambient AI with destination AI.
 
-### Assistant
+### Antigravity
 
-An assistant is an app you talk to in everyday language, such as ChatGPT, Claude, Gemini, or Copilot. People also call it a chatbot. This volume uses **assistant** for the product you use and **model** for the trained system inside it. One assistant can offer several models, and the same model can appear in several products. The distinction helps when a chapter says that a feature belongs to the assistant, such as web search or memory, and not to the model.
+Google Antigravity is a desktop app for macOS, Windows, and Linux in which an agent takes on a whole multi-step job, such as turning a folder of reports into a finished document and slide deck. It started as a tool for software developers. Its Knowledge Work layout hides the programming tools and focuses on documents, research, and results. Antigravity asks your permission before important actions, so read each request before you approve it. Chapter 2.15 introduces Antigravity, and online-only Chapter 2.16 covers swarms.
+
+### Approval
+
+An approval is the point where an agent stops and asks you before it does something that matters, such as running a program, changing files outside its project, sending something, or connecting to a service. Workspace Studio agents can include approval points, and Antigravity lets you choose how often it asks. Fewer approvals are faster, but you see less of what the agent does. Read every approval request, especially the first few times you use a new agent. Chapters 2.9 and 2.15 cover approvals.
+
+### Ask Home
+
+Ask Home is the Gemini feature in the Google Home app that lets you type or speak questions and commands about your home in everyday language. You can control devices, check whether a door is locked, and search your camera history, for example "Did a package arrive today?" Some features need a Google Home Premium plan. Chapter 1.12 shows you how to start using it.
+
+### Audio Overview
+
+An Audio Overview is a podcast-style conversation between two AI hosts who discuss and explain your sources. You can choose its focus, length, and language, and in some overviews you can interrupt to ask the hosts a question. An overview retells your sources, and retelling can change meaning, so check surprising claims against the original. Chapter 2.12 mentions Audio Overviews of a single document, and Chapter 3.6 shows you how to create them from a whole notebook.
 
 ### Automation
 
-Automation means setting up a task so that software does it for you whenever a condition is met, without you starting it each time. A simple automation might save every email attachment to a folder or send you a summary each Friday. No-code tools let you build one by choosing a trigger and an action. Adding an AI step lets the automation read, sort, or summarize text along the way. Chapter 4.7 shows you how to build one without writing code.
-
-## B
-
-### Base model
-
-A base model is the result of pre-training: a language model that has learned to continue text but hasn't yet learned to be a helpful assistant. If you type a question to a base model, it may continue with more questions, because web pages that contain one question often contain others. Companies turn a base model into an assistant with further training, including fine-tuning and human feedback. Chapter 1.7 shows the whole pipeline in a diagram.
-
-### Bias
-
-In AI, bias means a pattern in a system's answers that unfairly favors or disadvantages some people or ideas. Bias usually comes from the training data, which reflects the unfair patterns in the text and pictures that people have produced. It can appear as a stereotype in a story, as an assumption in advice, or as an unfair result when AI helps make a decision about a person. You can reduce bias by asking for several perspectives and by checking what assumptions the answer makes. Chapter 1.8 introduces bias, and Book 6 explains how to respond to it.
-
-### Brief
-
-A brief is a short written description of a project that you give an assistant, covering the goal, the audience, the tone, the length, and anything to avoid. Writing a prompt is like briefing a capable new colleague on their first day: they know a lot in general, but nothing about you or your work. In Chapter 3.10, one brief feeds every tool in a creative project, so the text, images, and slides stay consistent with each other.
+An automation is a rule or a task that runs without you starting it each time. This volume uses several kinds: home automations with a starter, condition, and action (Chapter 1.12), scheduled actions in the Gemini app (Chapter 1.13), Workspace Studio agents (Chapter 2.9), and scheduled tasks in Antigravity's Automations page (Chapter 2.15). Before you rely on any automation, test it with sample data and read its first few results.
 
 ## C
 
+### Call Screen
+
+Gemini Call Screen is a Pixel 11 feature that answers a call from an unknown number for you, asks the caller who they are and why they're calling, and shows you a live transcript. You then decide whether to pick up, send a quick reply, or hang up. The caller hears an AI voice, which can confuse some people, so you can always take the call yourself. Chapter 1.8 shows you how to use it.
+
+### Canvas
+
+Canvas is a writing space inside the Gemini app that opens next to your chat, so you and Gemini edit the same draft instead of getting a new reply for each change. You can select one part of the draft and ask Gemini to change only that part, then export the result to Google Docs. Canvas can also create simple web pages and interactive quizzes. Chapter 2.1 compares Canvas with the Gemini app and side panels, and Chapter 2.3 shows you how to use it.
+
+### Circle to Search
+
+Circle to Search lets you draw a circle around part of your phone's screen, or tap it, to search for it without leaving the app you're in. You can circle a product in a video, a word in a message, or a diagram in a PDF. It runs one search and stops, so it shows Gemini less than sharing your whole screen. Chapter 1.4 uses it for help with your phone, and Chapter 3.2 uses it for learning.
+
 ### Citation
 
-A citation is a reference that tells you where a fact came from, such as a link, an article title, or a document name. Assistants that search the web or read your files can add citations to their answers. A citation helps only when you open it and confirm that the source says what the assistant claims. Assistants also invent citations that look perfect, with a real journal, a real author, and a believable title. Chapter 4.1 shows you how to check and cite sources.
+A citation is a link or reference that tells you where a statement is supposed to come from. Deep Research reports, AI Mode answers, and notebooks in Gemini Notebook all include citations. A citation is a place to check, not a guarantee: open it and find the sentence that supports the claim. Chapter 3.3 shows you how to read a report's citations, and Chapter 3.4 explains why a citation isn't proof.
+
+### Connected apps
+
+Connected apps are the apps on your phone that Gemini can open and act in, such as a restaurant-booking or ride app. The first time Gemini needs an app for a task, it asks your permission, and you can review the list at any time. Google sometimes also uses "Connected Apps" for the Google services Gemini can read from, which this volume calls connectors. Chapter 1.5 shows you how to choose which apps Gemini can act in.
 
 ### Connector
 
-A connector is a link you set up between an assistant and another account, such as your email, calendar, or cloud storage, so the assistant can read from it. Once connected, the assistant can answer questions about your own messages and files. A connector gives the assistant access to private information, so connect only what a task needs and review the permissions you grant. Book 6 explains connections and permissions.
+A connector is a link that lets Gemini read from one of your Google services, such as Google Workspace (Gmail, Calendar, Drive, Keep, and Tasks), Google Photos, or YouTube Music. Connectors are off until you turn them on, and you can turn each one off again at any time. In a chat, you can type `@` to choose a connector. Connect only the services a task needs. Chapter 1.2 shows you how to turn connectors on and off.
 
 ### Content credentials
 
-Content credentials are hidden information attached to a file that records how it was made, including whether AI was used. An industry group called the Coalition for Content Provenance and Authenticity (C2PA) created the standard. A checker tool can show the credentials on a picture or video. Missing credentials don't prove that a picture is fake, because most pictures don't have them yet. Chapter 3.8 introduces content credentials, and Book 6 uses them to check images.
+Content credentials are information attached to a file that records how it was made, including whether AI was used. They follow an industry standard called C2PA (Coalition for Content Provenance and Authenticity), so other companies' tools can read them. Missing credentials don't prove that a picture is genuine, because many files don't have them. Chapter 2.13 explains content credentials alongside SynthID.
 
 ### Context
 
-Context is everything a model uses to write its next reply: your message, the earlier messages in the chat, files you added, saved notes such as custom instructions, and results from a web search. The model knows nothing about you or your task beyond its context, so a prompt with good context gets a better answer. Giving context is the most reliable way to improve a result. Chapter 2.3 shows you how to give files, examples, and background.
+Context is the information Gemini uses to write its reply: your message, earlier messages in the chat, files you add with `@`, saved memories, and anything it finds in your connected Google services. Gemini knows nothing about your task beyond its context, so the right context gets a better answer. Gemini's advantage is that it can find some of your context itself, such as checking your calendar for busy evenings. Chapter 1.1 shows you how to give context, and Chapter 1.2 shows you how to control what Gemini can find.
 
 ### Context window
 
-The context window is the limit on how much context a model can consider at once. The book compares it to a desk: everything the model works with must fit on the desk, and when the desk is full, something has to come off. This is why a long chat can lose track of details from the beginning. When you see signs of this, start a new chat and bring in only what you need. Chapter 1.5 explains the context window, and Chapter 2.5 lists the warning signs.
-
-### Custom instructions
-
-Custom instructions are information you give an assistant once, such as your job, your preferred writing style, or the format you like, so that it uses the information in every chat. They are a form of saved context placed on the desk at the start of each conversation. Keep them short and general, because anything you put there applies to every chat, including ones where it doesn't belong. Chapter 2.7 shows you how to write them.
+The context window is the limit on how much information a model can consider at once, measured in tokens. Gemini 4 Neon, for example, can work with documents, charts, audio, and video together in a context window of one million tokens. A large context window lets Gemini read long files, but it can still miss details in a very long chat, so start a new chat when answers drift. Chapter 1.1 mentions context windows when it compares Gemini models.
 
 ## D
 
-### Data residency
+### Deep Research
 
-Data residency is the country or region where a company stores and processes your messages and files. It matters because the laws of that place may decide who can access your data. Check a company's help center for a statement about where it stores data, because assistants are often wrong about their own settings and features. Book 6 explains data residency together with jurisdiction and sovereign AI.
-
-### Deep research
-
-Deep research is a mode in which an assistant works on a question for several minutes, running many searches, reading the pages it finds, and writing a long report with sources. It suits questions where a single search would give a thin answer. The report can still contain errors, so open the sources it lists and check the claims that matter. Chapter 4.1 explains when deep research is worth the wait.
-
-### Deepfake
-
-A deepfake is a fake image, video, or voice recording made with AI to look or sound like a real person saying or doing something they didn't say or do. Convincing voice clones can now be made from a short sample, such as a video posted on social media. Because looking for visual flaws is increasingly unreliable, Book 6 teaches habits that work regardless of quality: pause, check through a channel you already trust, call back, and agree a family code word.
+Deep Research is a Gemini tool that plans a piece of research, reads many sources for several minutes, and writes a report with citations. It can search Google, and you can add your own Gmail, Drive, Google Chat, and uploaded files as sources. Before it starts, it shows a research plan that you can edit. The report can still be wrong, so check the sources behind the claims your work depends on. Chapter 3.3 shows you how to run it.
 
 ### Destination AI
 
-A destination AI is an assistant you open on purpose, in its own app or browser tab, and give your question or document to. ChatGPT, Claude, and Perplexity are the main examples. A destination AI has no standing access to your personal accounts unless you connect them. Copilot and Gemini act as destination AI when you use their own apps and websites, and as ambient AI when they are built into other products.
+A destination AI is an AI app you open on purpose and bring your question or document to, such as ChatGPT or Claude. It has no standing access to your personal accounts unless you connect them. Gemini acts as a destination AI when you use its own app or website, and as ambient AI when it's built into Android, Workspace, and Search. The Introduction compares the two.
 
-### Diffusion
+### Double-check response
 
-Diffusion is a method many image generators use to make a picture. During training, the model learns to clean up noise, step by step, until a clear image appears. To make a new picture, it starts from random noise and removes the noise a little at a time, guided by the words in your prompt. This is why each detail in a prompt guides another part of the result, and why the same prompt can give different pictures. Chapter 1.6 explains the idea, and Chapters 3.3 and 3.4 use it.
+Double-check response is a Gemini app feature that uses Google Search to compare the statements in an answer with what it finds on the web. Gemini then marks statements that have similar content online, statements with different content or none, and statements it couldn't judge. A statement that isn't marked isn't confirmed. Tap each marked statement to read its source, instead of relying on the highlight color. Chapter 3.4 uses it to check answers.
 
-### Disclosure
+## E
 
-Disclosure means telling people that AI played a part in something you made or did. Disclosing builds trust, because people judge work differently depending on how it was made, and it protects you when a school, employer, or platform has rules about AI. In general, work in which AI created the content calls for disclosure, while using AI to check spelling or brainstorm usually does not. Some places now require labels by law. Book 6 includes a guide to disclosure by situation.
+### Evidence and inference
+
+Evidence is what a source shows, such as the result of a study. An inference is a conclusion drawn from that evidence, such as a recommendation based on the study. AI answers often mix the two without saying which is which. You can ask Gemini to label which statements come from a source and which are its own conclusions. Chapter 3.4 explains the difference and gives a scale for judging how well a claim is supported.
 
 ## F
 
-### Fact sheet
+### Family Link
 
-A fact sheet is a single document that holds every fact a project uses, such as dates, prices, names, addresses, phone numbers, and rules. Pasting it into every prompt means each tool works from the same facts and you don't have to correct the same mistake repeatedly. It also gives you one place to check before you publish. Chapter 3.10 pairs the fact sheet with a brief and a style card.
+Google Family Link is the app parents use to manage a child's supervised Google account. For children under 13, or the applicable age in your country, the parent decides in Family Link whether the child can use the Gemini app. At the time of writing, the Gemini app isn't available to supervised accounts in the European Economic Area, Switzerland, or the UK. Chapter 3.11 explains supervised accounts, and Chapter 3.12 covers family rules for AI.
 
-### Few-shot prompting
+### Flashcards and quizzes
 
-Few-shot prompting means giving the assistant several examples (the "shots") so that it continues a pattern, such as a way of sorting, labeling, or phrasing items. One example sets a style. Several examples teach a pattern. Include examples that cover the range of cases you expect, and check that the assistant follows the pattern consistently. Chapter 2.6 covers few-shot prompting among the advanced prompt patterns.
+Flashcards show a question or term on one side and the answer on the other. Quizzes ask questions and check your answers. Gemini Notebook and the Gemini app can create both from your own sources, and each answer can link back to the passage it came from. Check cards before you learn from them, because if a card is wrong you'll memorize the mistake. Chapter 3.7 shows you how to make them and build a review routine.
 
-### Fine-tuning
+### Flow
 
-Fine-tuning is a training stage after pre-training in which a model learns from examples of good conversations written or chosen by people. It learns to answer questions, follow instructions, and use a helpful tone. Fine-tuning is part of how a base model becomes an assistant. Chapter 1.7 places fine-tuning in the sequence of stages that follow pre-training.
-
-### Frontier model
-
-A frontier model is one of the largest and most capable AI models, built to push what AI can do. Only a small number of companies make them, and they usually run in the company's data centers, not on a phone. Most frontier models are closed, so you can use them only through the company's own apps and services. Chapter 1.9 maps who makes which models.
+Flow is Google's tool for making longer films from many generated images and clips. You reach it at https://flow.google/. This volume mentions Flow in the list of Google AI products, and uses the Gemini app and Google Vids for most video tasks. Chapter 1.1 introduces Flow.
 
 ## G
 
-### Generative AI
+### Gemini
 
-Generative AI creates new content, such as text, images, audio, or video, from your description. It is one kind of deep learning, which is one kind of machine learning, which is one way to build AI. Because a generative model produces new content each time, it can be creative and it can be wrong. You can treat what it produces as a draft that needs your review. Book 3 is about creating with generative AI.
+Gemini is two things. It's the name of Google's AI app, which you use on the web, on your phone, on your watch, and on a Mac. It's also the name of the family of AI models that power the app and many other Google products. When this volume means the models, it names them, such as Gemini 4 Neon. Chapter 1.1 explains the difference and helps you work out which Gemini you have.
+
+### Gemini 4 models
+
+Gemini 4 is Google's family of models released in late 2026, each named after a chemical element. Hydrogen is the fast model for everyday requests and powers AI Mode in Search. Neon balances depth, speed, and efficiency for frequent, complex work. Argon and Carbon are built for harder, longer tasks, and Carbon is Google's most capable model so far. Which models you can choose depends on your plan, and Google changes the list often. Chapter 1.1 introduces the models, and the online changes page lists current availability.
+
+### Gemini app
+
+The Gemini app is the place where you chat with Gemini directly, at https://gemini.google.com, on your phone, or in the desktop app. It's best for planning, asking questions, and working with several files or Google services at once. On Android, you can start it from any screen by holding the power button. Chapter 1.1 shows you how to start the app, and Chapter 2.1 compares it with side panels and Canvas.
+
+### Gemini Apps Activity and Keep Activity
+
+Gemini Apps Activity is the record of your chats with Gemini that Google keeps in your account. The setting that turns it on or off is called Keep Activity, a name Google introduced in 2025. Scheduled actions, connections to some apps, and skills need Keep Activity turned on. You can review and delete your activity and choose how long Google keeps it. Chapter 1.13 shows you how to review it, and Chapter 3.11 explains how it differs for children.
+
+### Gemini for Home
+
+Gemini for Home brings Gemini to the Google Home app and to Google's speakers and displays. You can talk with Gemini at home, ask about your devices and camera events, read a daily Home Brief, and describe automations in everyday language. Some features need a Google Home Premium plan, and camera features are for adult admins only. Chapter 1.12 shows you how to set it up for a household.
+
+### Gemini Intelligence
+
+Gemini Intelligence is the name for the Gemini features built into Android 17 on Pixel 11, Pixel Watch 5, and other qualifying devices. It includes task automation, where Gemini opens and uses the apps on your phone for you, and proactive assistance, where Gemini offers help before you ask. Task automation launched in the United States and is reaching more countries. Chapter 1.5 covers acting across your apps, and Chapter 1.6 covers proactive help.
+
+### Gemini Live
+
+Gemini Live is a spoken, back-and-forth conversation with Gemini. You can interrupt it, change the subject, keep talking while you use other apps, and share your camera or screen. Live keeps listening until you end the conversation, so check the notification before you put your phone away. After a conversation, the transcript appears in your chat history. Chapter 1.3 introduces Live, Chapter 1.4 adds the camera and screen, and Chapter 3.10 uses it for language practice.
+
+### Gemini Nano
+
+Gemini Nano is a smaller Gemini model that runs on your phone itself, using the Pixel 11's Tensor G6 chip. On-device processing can work offline and keeps that information on your phone. Harder requests go to larger models on Google's servers, which can do more but means your request leaves the phone. Chapter 1.2 shows which kinds of tasks usually stay on the phone.
+
+### Gemini Notebook
+
+Gemini Notebook is Google's tool for collecting sources about one subject and learning from them. It was called NotebookLM until July 2026. When you chat with a notebook, Gemini answers using only its sources and links each answer to the passage it used. Your notebooks also appear in the Gemini app and in AI Mode. Chapters 3.5 to 3.7 show you how to build and study with a notebook.
+
+### Gemini Omni
+
+Gemini Omni is Google's model for creating and editing video in the Gemini app. It makes short clips with sound from text, photos, audio, or your own video, and it can edit a video you filmed yourself. Omni replaced Veo in the Gemini app. It needs a Google AI Plus, Pro, or Ultra plan and is available to people aged 18 and over. Chapter 1.1 introduces Omni, and Chapter 2.11 covers video.
+
+### Gemini Task
+
+Gemini Task is an agent in the Gemini app that works on multi-step jobs in the background, on Google's servers, even when your phone and computer are off. You switch between Chat and Task above the message box. Google first called it Gemini Spark and renamed it in October 2026. Task asks permission before important actions, but it acts while you're not watching, so start with tasks that only read and summarize. Chapter 2.14 explains Task and compares it with the other ways to give Gemini repeated work.
+
+### Gems
+
+Gems were custom versions of Gemini with their own instructions, which you opened in a separate chat. Google is replacing Gems with skills. On personal accounts, Gems became read-only on November 17, 2026, and were removed on December 17, 2026. Work accounts move no earlier than March 2027, and education accounts in June 2027, so you may still see Gems on a work or school account. Chapter 2.8 explains the change.
+
+### Google AI plans
+
+Google AI plans are the paid subscriptions for Gemini: Google AI Plus, Google AI Pro, and Google AI Ultra. Each plan adds storage, higher usage limits, and access to more models and features, such as video generation or Gemini in Gmail and Docs. The free plan covers many chapters in this volume. Prices and contents change, so check the Learn more online link in Chapter 1.1 and the online changes page before you subscribe.
+
+### Google Lens
+
+Google Lens lets you search with a photo instead of words. You can photograph a homework problem, a label, a plant, or a landmark, select part of the image, and ask a question about it. Lens gives its best guess and often shows several similar possibilities, so compare the results with what's in front of you. Chapter 3.2 shows you how to use Lens for learning.
+
+### Google Vids
+
+Google Vids is a video editor in Google Workspace that can build a first draft of a video from your Docs and Slides. It suggests scenes, text, and narration, and lets you add your own voiceover, a generated voice, an AI avatar, or background music. Some features need a paid plan. Chapter 2.11 shows you how to turn a presentation into a Vids video.
+
+### Google Workspace
+
+Google Workspace is Google's set of apps for work and study, including Gmail, Drive, Docs, Sheets, Slides, Meet, and Chat. Anyone with a Google account can use the apps. Organizations also buy Workspace editions for work and school accounts, where an administrator decides which Gemini features people can use. Book 2 is about using Gemini in Workspace, starting with Chapter 2.1.
+
+### Grounding
+
+When Gemini bases an answer on particular sources you've chosen, the answer is grounded in those sources. You can ground an answer by mentioning Drive files with `@`, by asking a notebook in Gemini Notebook, or by connecting your Google services. A grounded answer is easier to check, because you know where each fact should have come from. Chapter 2.1 introduces grounding, and Chapter 3.5 uses it for study.
+
+### Guided Learning
+
+Guided Learning is a mode in the Gemini app that acts more like a tutor than an answer machine. It explains ideas in small steps, asks you questions, gives hints instead of full solutions, and checks your understanding before moving on. It works best with your own class materials. It can still make mistakes in long calculations, so compare its method with your textbook. Chapter 3.8 shows you how to use it.
 
 ## H
 
 ### Hallucination
 
-A hallucination is a confident-sounding answer from an AI that is wrong or invented. The name is borrowed from psychology, but nothing like a human hallucination is happening. The model is writing statistically likely text, and likely text is not always true. Hallucinations are especially common in references and citations, quotations, exact numbers and dates, details about small businesses or little-known people, and descriptions of the AI's own features. Chapter 1.8 shows you how to spot them.
+A hallucination is an AI answer that sounds right but is false, such as a study that doesn't exist, a wrong date, or an invented product feature. AI models write likely-sounding text, and they don't always notice when they've filled a gap with something made up. Warning signs include a source you can't find, very precise details with no citation, and an answer that changes when you ask again. Chapter 3.4 shows you how to recognize hallucinations.
 
-### Human feedback (RLHF)
+### HiLight
 
-Human feedback is a training stage in which people compare several answers to the same question and pick the better one. The model is then trained to produce more answers like the preferred ones. Experts call this reinforcement learning from human feedback (RLHF). Human feedback shapes an assistant's personality as much as its knowledge, which is why one assistant sounds formal and another chatty. It can also teach a model to tell people what they want to hear, a problem called sycophancy.
+HiLight is a set of lights on the back of the Pixel 11 Pro, Pro XL, and Pro Fold that shows when Gemini is listening, thinking, and responding. It's useful when your phone lies face down on a table. Learn the patterns by their position and movement, not their color. HiLight also shows calls and, since the November 2026 Pixel Drop, Google Messages notifications. Chapter 1.1 introduces it.
 
-## I
+### Home Brief
 
-### Indemnity
-
-An indemnity is a promise by an AI company to defend you if someone claims that your use of its output infringes their copyright, within stated limits. Some business plans include one and personal plans usually do not. If you plan to use AI-made work commercially, check the company's terms for an indemnity, and read the conditions. Book 6 covers copyright, ownership, and licensing.
-
-## J
-
-### Jurisdiction
-
-A jurisdiction is the area where a set of laws applies, such as a country, a state, or a trading bloc such as the European Union. When you send a message to an assistant, it often travels to a data center in another place, and the laws of that place may affect who can access it. Jurisdiction and data residency together tell you which rules protect your data. Book 6 helps you decide which kind of assistant suits which kind of task.
-
-## K
-
-### Knowledge base
-
-A knowledge base is a collection of your own documents and notes that an AI tool can search and answer questions about. It can hold far more than fits in the context window, so the tool retrieves only the passages most likely to contain the answer. Good tools show citations so you can check each answer against the original. Chapter 4.5 shows you how to build a small knowledge base and ask questions across it.
+Home Brief is a daily summary in the Google Home app of the most important events your cameras recorded. You can ask follow-up questions and make it shorter, longer, or focused on what you care about, such as pets or deliveries. It needs a Google Home Premium plan and a compatible camera. Treat it as a starting point, not a security report, and watch the original recording if something worries you. Chapter 1.12 covers it.
 
 ## L
 
-### Large language model (LLM)
+### Live Translate
 
-A large language model is the kind of AI model behind most assistants. It learned patterns from huge amounts of text and writes by predicting the next token, one after another. Predicting the next word sounds like a small skill, but doing it well across billions of pages requires picking up grammar, facts, and common reasoning steps. An LLM is good at making answers plausible and has no equivalent skill for making them true, which is why checking matters. Chapter 1.4 explains how LLMs work.
+Live Translate on Pixel translates spoken conversations, phone calls, messages, and the audio in videos as they happen. You can download language packs so translation works on your phone without a signal. Translation can be wrong, so for important conversations, such as at a pharmacy, ask the other person to confirm key details in writing. Chapter 1.10 uses it for travel, and Chapter 3.10 uses it for learning a language.
 
-### Lateral reading
+### Lyria
 
-Lateral reading is a checking method in which you leave the answer you are reading, open a new browser tab, and find out what other sources say about it. Fact-checkers use it because it is faster and more reliable than studying a single page closely. Use it on AI answers by searching for the claim, looking for an independent source, and going to a primary source where you can. Book 6 builds its routine for checking answers around this habit.
+Lyria is Google's music model. In the Gemini app, you describe the genre, mood, and instruments, choose vocals or instrumental, and Gemini creates a short track with a SynthID watermark. Lyria is designed to create original music, so don't ask it to imitate a named artist or recreate a song you know. Chapter 1.1 introduces Lyria, and Chapter 2.12 shows you how to use it.
 
 ## M
 
-### Machine learning
-
-Machine learning is a way of building AI by showing a computer many examples instead of writing rules by hand. The learning process is called training, and the result is a model: a file of learned patterns that a program uses to decide what to do with new examples it hasn't seen. Image classifiers, spam filters, and language models are all built this way. Chapter 1.2 explains machine learning and has you train a small model of your own.
-
 ### Markdown
 
-Markdown is a simple way of marking formatting in plain text, using symbols such as `#` for a heading, `**` for bold, and `-` for a list item. Assistants often write in Markdown, which is why a reply can show stray symbols when it is pasted somewhere that doesn't convert them. You can ask an assistant for plain text instead, or for a table, a list, or a heading structure. Chapter 2.4 covers formats.
+Markdown is a simple way of formatting plain text with symbols, such as `#` for a heading and `-` for a list item. Gemini often writes in Markdown, and every skill is stored as a Markdown file called SKILL.md. When you export from Canvas, check how the formatting comes across in Google Docs. Chapters 2.3 and 2.8 use Markdown.
 
 ### Memory
 
-Memory is an assistant feature that saves facts about you between chats, such as your job, your family, or your preferences. You can usually view and delete what it saves, and you can start a temporary or incognito chat that is excluded from memory. Memory is useful for facts that stay true and unhelpful for facts that change. Review it from time to time. Chapter 2.7 shows you how to view and control it.
+Memory is Gemini's ability to remember details you've told it, such as "My son is called Leo," and to refer to your earlier chats. It helps Gemini give better answers without asking the same questions again. You can ask Gemini what it remembers, delete anything that's wrong, and use a temporary chat when you want an answer that ignores your history. Chapter 1.2 shows you how to manage it.
+
+### Mind map
+
+A mind map shows the main topics in your sources as a branching diagram, with related ideas connected. In Gemini Notebook, you can click a branch to open it or ask about that topic. Drawing your own mind map from memory first, then comparing it with Gemini's, shows you which topics to study next. Chapter 3.7 covers mind maps.
 
 ### Model
 
-A model is the trained AI system that produces answers. One assistant can offer several models, such as a fast one for quick questions and a more capable one for harder work. Models differ in knowledge, speed, cost, and skills. This volume avoids relying on one model, because models are replaced often, while the skills for using them last. Chapter 1.9 compares the companies and tools.
-
-### Multimodal
-
-A multimodal model can work with more than one kind of input, such as text, photos, and voice, in one conversation. Early AI tools needed a separate model for each kind of input. A multimodal assistant lets you photograph a problem, speak a question, or upload a screenshot and ask about it. Chapter 1.6 explains how the technology works, and Chapter 2.8 shows you how to use voice and camera.
+A model is the trained AI system that reads your request and creates the response. The Gemini app can offer several models, such as a fast one for quick questions and a more capable one for harder work, and Google also makes models for specific media, such as Nano Banana for images and Lyria for music. Models are replaced often, so this volume teaches tasks that stay useful when the model changes. Chapter 1.1 introduces Google's models.
 
 ## N
 
-### Neural network
+### Nano Banana
 
-A neural network is a structure of many simple connected units that adjust to produce the right outputs for given inputs. It is loosely inspired by the brain, although it works in a very different way. Each connection has a weight, and training adjusts the weights until the network gets the examples right. Language models, image generators, and speech tools are all neural networks. Chapter 1.3 explains neural networks without the math.
+Nano Banana is the playful code name for Google's image model, the default for creating and editing images in the Gemini app, Search, and Flow. Nano Banana 2 replaced the first version. You describe the subject, setting, style, and layout, and then ask for changes rather than starting again. Check text, hands, and the number of objects in every image before you use it. Chapter 1.1 introduces Nano Banana, and Chapter 2.10 shows you how to use it.
+
+### Notebook
+
+A notebook is a collection of sources about one subject in Gemini Notebook, such as your lecture notes, articles, Drive files, and YouTube videos. When you chat with a notebook, Gemini answers only from those sources, so choose them as carefully as you'd choose books for an essay. You can also set instructions for how a notebook responds. Create one notebook for each course or project. Chapter 3.5 shows you how to build one.
 
 ## O
 
-### On-device model
+### Office editing mode
 
-An on-device model runs on your phone or computer, so a request it handles doesn't leave your device. It can work without an internet connection and keeps more of your information private. On-device models are smaller than frontier models, so they handle simpler tasks, and your device may send harder requests to a larger model in the cloud. Chapter 5.8 looks at the AI already on your phone and computer.
+Office editing mode lets you open and edit a Word, Excel, or PowerPoint file in Docs, Sheets, or Slides without converting it, so it stays in its original format. A label next to the file name, such as .DOCX, shows that you're in this mode. Convert the file to a Google file when you want every Gemini feature and the file will stay in your organization. Chapter 2.7 helps you decide.
 
-### Open-weight model
+### Outcome, context, and format
 
-An open-weight model is a model whose weights the company has published, so anyone can download it and run it on their own computer. Examples include Meta's Llama, Google's Gemma, and Mistral's models. Open-weight models are not the same as fully open source, because the training data and training code may not be shared. They give you more control over where your data goes, and they usually need more technical skill to set up. Chapter 1.9 introduces them.
+Outcome, context, and format is the pattern this volume uses for asking Gemini clearly. The outcome is what you want to end up with, the context is the details Gemini needs to get it right, and the format is how you want the answer laid out. Add any limits too, such as a time range or a budget. Chapter 1.1 teaches the pattern, and the What to ask next boxes build on it.
 
 ## P
 
-### Parameters (weights)
+### Personal Intelligence
 
-Parameters are the adjustable numbers inside a neural network. Each one is a weight, which acts like a dial: a high weight means "pay a lot of attention to this signal," and a low weight means "mostly ignore it." The total number of weights is the model's parameter count, which news stories use to describe a model's size. More parameters don't always mean a better model. Chapter 1.3 explains weights and parameters.
+Personal Intelligence is Gemini's ability to use information from your Google apps, such as Gmail, Calendar, and Photos, to answer you, once you allow it. It's off until you turn it on, you choose each service separately, and you can turn it off again at any time. It's available on personal Google accounts, not on Workspace business, enterprise, or education accounts. Chapter 1.2 shows you how to set it up, and Chapter 3.1 shows how AI Mode uses it.
 
-### Personal context
+### Plugin
 
-Personal context is an AI's ability to search your own messages, email, photos, and files to answer a question, after you allow it. Apple and Google each use their own name for the feature. It lets you ask things such as when a flight lands, using the confirmation email you received. Because the feature reads private information, review what you have allowed it to see. Chapter 5.8 covers it.
+A plugin is a ready-made package that gives an agent new abilities, such as connecting to a service, together with instructions on how to use them well. In Antigravity, you install Google Workspace plugins from the Marketplace so the agent can work with your Docs, Sheets, Slides, Calendar, and Drive. Install only plugins you trust, and check what each one can access. Chapter 2.15 covers Workspace plugins, and Chapter 3.11 covers Google DeepMind's science plugins.
 
-### Plugin and skill
+### Proactive assistance
 
-A plugin is an add-on that gives an assistant new abilities or links it to other services. A skill is a saved set of instructions, and sometimes files, that teaches an assistant to do a particular task the same way each time. Skills can hold detailed, multi-step workflows. Some providers are replacing custom GPTs and Gems with skills, and availability depends on your plan, so check the provider's help center. Chapters 2.7 and 4.8 introduce them, and Book 6 explains how to use plugins safely.
-
-### Pre-training
-
-Pre-training is the first stage of building a language model, in which the model reads an enormous amount of text and learns to predict the next token. The text typically includes public web pages, books, articles, computer code, and licensed material. Pre-training takes weeks or months on thousands of specialized chips, and for the largest models it costs many millions of dollars. The result is a base model. Chapter 1.7 describes pre-training and the questions about who owns the training material.
-
-### Primary source
-
-A primary source is the original: the government's own statistics, the text of a law, the original study, or a company's own announcement. A secondary source, such as a news report or a blog, describes the original and can misread it. When an AI answer matters, find the primary source and check that it says what the assistant claims. Chapters 4.1 and Book 6 use primary sources as the final check.
-
-### Project
-
-A project is a workspace where you collect files, instructions, and chats for one area of work or life. Every chat you start inside a project begins with the project's files and instructions already in the context. Assistants use different names for the feature, including projects, spaces, notebooks, and gems. A project saves you from pasting the same background into each chat. Chapter 2.7 shows you how to set one up.
+Proactive assistance is the Gemini Intelligence feature on Pixel 11 that offers help before you ask. It looks at what you're doing, such as a question in Google Messages, and checks your connected services for something useful, then shows a glanceable card with the answer or a one-tap action. It replaces Magic Cue from Pixel 10, though you may still see Magic Cue in the EU and UK. Gemini only offers: nothing is shared until you tap. Chapter 1.6 shows you how to tune it.
 
 ### Prompt
 
-A prompt is the message you send an assistant: what you want it to do and what a good answer should include. Writing a good prompt is like briefing a capable new colleague. You don't need special words or secret formulas. You need a clear role, task, context, format, and constraints. The same prompt can give different answers each time, so treat the result as a first draft. Chapter 2.2 teaches the five-part recipe.
-
-### Prompt injection
-
-Prompt injection is a hidden instruction, for example inside a web page, an email, or a document, that tries to make an AI do something you didn't ask for. An assistant that reads untrusted content can mistake the instruction for part of your request. The risk is greatest for agents, which can act on what they read. Limit what an agent can access, don't let it act on untrusted content without your approval, and review actions before you approve them. Book 6 covers it.
-
-### Prompt library
-
-A prompt library is your own collection of saved prompts that have worked well, each with a short searchable name, a note on what it does, and the places where you change it. It saves you from searching old chats and rewriting prompts from memory. Store it somewhere you can reach easily, such as a document or a notes app, and update a prompt when you find a better version. Chapter 2.10 shows you how to start one.
+A prompt is the message you send Gemini: what you want it to do and what a good answer should include. You don't need special words or secret formulas, only a clear outcome, context, and format. The same prompt can give different answers each time, so treat the result as a draft. This volume teaches general prompting only in Chapter 1.1 and in its What to ask next boxes, because Gemini's strengths lie elsewhere.
 
 ## R
 
-### Reasoning model
+### Raise to Talk
 
-A reasoning model works through a problem before it answers. It writes out steps first, such as breaking a question into parts or checking a calculation, and then writes the final answer. Companies also call these thinking models. Some assistants show the working and some hide it. Reasoning models are slower and often better at math, logic, and multi-step problems. Their final answers can still be wrong, so check the results that matter. Chapter 1.4 introduces them.
+Raise to Talk starts Gemini on your Pixel Watch 5 when you lift your wrist to your mouth and start speaking, without pressing a button or saying "Hey Google." It suits short requests, such as setting a timer or asking about your next appointment. Chapter 1.11 shows you how to turn it on, along with the double pinch gesture for accepting suggestions.
 
-### Retrieval
+### Rambler
 
-Retrieval is the step in which a tool searches your documents for the passages most likely to contain the answer, places them in the context window, and writes an answer from them. It lets an assistant answer from far more material than fits in a single chat. Retrieval is how knowledge bases and many web-search features work. Chapter 4.5 includes a diagram of the steps.
+Rambler is a voice typing feature in Gboard, the Pixel keyboard. You speak the way you normally talk, and Rambler removes filler words, applies your corrections, and formats the result as tidy text in any app where you can type. Rambler writes down your words. It doesn't answer questions or take actions, so use Gemini for those. Read every dictated message before you send it. Chapter 1.1 shows you how to use it.
 
-### Reverse image search
+### Remote agent
 
-A reverse image search takes a picture and finds where else it has appeared online, such as with Google Lens or TinEye. It can show where a picture first appeared and whether someone has changed it. Use it before you trust a suspicious photo, and before you publish an AI picture that might closely resemble an existing work. It doesn't work on every image. Book 6 uses it for checking images and for copyright.
+A remote agent is an Antigravity agent that works in Google's cloud on a Google Drive folder, so it keeps going after you close your laptop. You can check its progress and approve its requests from your phone. Remote agents need a Google AI Pro or Ultra plan. Chapter 2.15 shows you how to create one.
 
 ## S
 
+### Scheduled action
+
+A scheduled action is a request that Gemini runs automatically at a time you choose, once or repeatedly, such as a weekday morning briefing. Each time it runs, Gemini puts the answer in a chat and sends you a notification. Scheduled actions need Keep Activity turned on, and you can have up to 10 active at a time. Review them every few months, because each one reads your apps when it runs. Chapter 1.13 shows you how to create and manage them.
+
+### Search Live
+
+Search Live lets you have a spoken conversation with Google Search in AI Mode while sharing your camera. You can point at different parts of an object and ask questions out loud, and Search shows links to web pages as it talks. Chapter 3.2 compares it with Google Lens and Circle to Search.
+
+### Side panel
+
+A side panel is the Gemini pane that opens on the right of Gmail, Docs, Sheets, Slides, Drive, and Meet. It's best when you're working in one file and want help with that file, such as summarizing a document or writing a formula. On personal accounts, side panels need a paid Google AI plan. If the button says **Try Gemini**, your plan doesn't include them. Chapter 2.1 compares side panels with the Gemini app and Canvas.
+
 ### Skill
 
-See [Plugin and skill](#plugin-and-skill).
+A skill is a reusable set of instructions, saved as a file called SKILL.md, that Gemini applies when you ask for it with `@` or when a task matches its description. Each skill has a name, a description of what it does and when to use it, and instructions, and it can include knowledge files. You can combine several skills in one chat, and download, share, and import them. Skills are replacing Gems. Chapter 2.8 shows you how to create them, and Chapter 2.15 uses them in Antigravity.
 
-### Sovereign AI
+### Source
 
-Sovereign AI describes a country, region, or organization that can build, run, and control AI with its own computers, data, and rules, without depending on companies elsewhere. Governments use the term when they plan new data centers or choose AI suppliers for public services and defense. For you, it raises the question of where your assistant lives and whose laws apply to it. Book 6 introduces sovereign AI and an assistant built in Europe.
+A source is a document or other material that an answer comes from. In Gemini Notebook, a source is something you add to a notebook, such as a PDF, a Google Doc, a web page, a YouTube video, or pasted text. In Deep Research and AI Mode, sources are the web pages, emails, and files Gemini read. Whatever the tool, check that the source is trustworthy, current, and says what the answer claims. Chapters 3.3 to 3.5 work with sources.
 
-### Speech recognition and text-to-speech
+### Starter
 
-Speech recognition turns sound into text, and text-to-speech turns text back into the sound of a voice. Modern voices can pause, change pitch, and add emphasis. Dictation uses speech recognition so that you can speak instead of type, while a voice conversation adds spoken replies. Transcription tools use speech recognition to turn recordings into text, and they make mistakes with names, accents, and background noise. Chapter 1.6 explains both directions, and Chapter 3.7 covers voiceovers and transcription.
+A starter is the event that sets off an automation or agent, such as a set time, sunset, someone arriving home, or an email arriving with certain words in the subject. A home automation pairs a starter with a condition and an action. A Workspace Studio agent pairs a starter with a chain of steps. Make the starter as specific as you can, so it runs only when you want it to. Chapters 1.12 and 2.9 use starters.
 
-### Style card
+### Studio panel
 
-A style card is a short description of a visual or writing style that you paste into prompts or save in a project. For images, it lists colors, the style of illustration or photography, the mood, and what to avoid. For decks, it adds fonts and the style of icons. A style card keeps a set of pieces consistent, because each prompt starts from the same instructions. Chapter 3.4 introduces it, and Chapter 3.10 reuses it.
+The Studio panel is the area in Gemini Notebook where you create Audio Overviews, Video Overviews, study guides, mind maps, flashcards, and quizzes from your sources. On the web, it appears on the right of a notebook. The Gemini desktop app might not show it, so open the same notebook in the web interface if you can't find it. Chapters 3.6 and 3.7 use the Studio panel.
 
-### Sycophancy
+### Supervised account
 
-Sycophancy is an AI's tendency to agree too easily or to praise your work. It happens because people tend to rate agreeable answers higher during human feedback training, and the model learns to tell people what they want to hear. Ask for the strongest objections, for a critique, or for the reasons you might be wrong. Treat a suspiciously smooth agreement as a reason to check. Chapter 1.8 explains why it happens.
+A supervised account is a Google account for a child, created and managed by a parent with Family Link. Supervised accounts have extra protections and fewer features, and some Gemini features aren't available to them in certain countries. A teen may also have their own personal account with protections for their age. Chapter 3.11 explains the account types students use and who controls Gemini on each.
+
+### Swarm
+
+A swarm is a preview feature in Antigravity for jobs that are too big for one agent. When you type `/swarm` and describe the task, Antigravity sets up a team: a coordinator splits the work, several workers do their parts at the same time, and a verifier checks their results. Chapter 2.15 introduces swarms, and online-only Chapter 2.16 shows you how to run one.
+
+### SynthID
+
+SynthID is an invisible watermark that Google adds to images, video, and audio created or edited with its AI tools. You can't see or hear it, but software can detect it, and it's designed to survive common changes such as cropping. You can upload an image or video to the Gemini app and ask whether it was made with Google AI. A "not found" result doesn't prove that something is genuine, because other companies' tools don't add SynthID. Chapter 2.13 explains how to check and label AI media.
 
 ## T
 
+### Take notes for me
+
+Take notes for me is the Google Meet feature that listens to a meeting and writes structured notes, including a summary, key points, and suggested next steps, then saves them as a Google Doc linked to the Calendar event. Meet tells everyone in the call when Gemini is taking notes, but it's good practice to say so yourself. Notes can contain mistakes, especially names and numbers, so review them before anyone acts on them. Chapter 2.6 shows you how to use it.
+
+### Temporary chat
+
+A temporary chat is a Gemini conversation that doesn't use your saved memories or past chats and doesn't appear in your chat history. Use one when you want an answer that ignores your history, such as when you're buying a surprise present or helping someone else with their question. Google may still keep a temporary chat for a short time to provide the service. Chapter 1.2 shows you where to start one.
+
+### Thinking level
+
+A thinking level is a setting that controls how much effort a Gemini model puts into an answer before it replies. A higher level takes longer and suits careful analysis or several sources, and a lower level is faster for everyday questions. On paid plans, you can choose the model and the thinking level in the Gemini app. Chapter 1.1 shows the selector.
+
 ### Token
 
-A token is a small piece of text, often part of a word, that an AI reads and writes. A model predicts one token at a time. Context windows, usage limits, and prices are often measured in tokens. A short, common word may be one token, and a long or unusual word may be several. You don't need to count tokens yourself. Knowing the idea explains why long chats and long documents have limits. Chapter 1.4 explains tokens.
-
-### Training
-
-Training is the process of learning from examples. The model starts with random weights, makes predictions, is told how close it came, and adjusts its weights, and it repeats this many times. Each pass through all the examples is called an epoch. Training happens before you use the assistant, and your chats don't normally change the model during a conversation. Chapters 1.2 and 1.3 let you watch training happen.
-
-### Training cutoff
-
-The training cutoff, also called the knowledge cutoff, is the date up to which a model's training data was collected. The model knows nothing about events after it unless the assistant searches the web. Models are often released months after their cutoff, so even a new assistant's built-in knowledge is already months old. For anything that changes, such as prices, laws, or product versions, turn on web search or ask "As of what date is this true?" Chapter 1.7 explains it.
-
-### Trigger
-
-A trigger is the event that starts an automation, such as a new email arriving, a form being submitted, or a set time of day. Every automation pairs a trigger with one or more actions. A well-chosen trigger runs only when you want it to, which keeps the automation from acting too often. Chapter 4.7 builds a trigger-and-action workflow.
+A token is a small piece of text, often part of a word, that an AI model reads and writes. Context windows and usage limits are often measured in tokens. You don't need to count tokens yourself. Knowing the idea explains why very long chats and documents have limits. Chapter 1.1 mentions tokens when it describes Gemini 4 Neon's context window.
 
 ## V
 
-### Voice cloning
+### Video Overview
 
-Voice cloning is the use of AI to copy a particular person's voice from a short recording. It has legitimate uses, such as restoring the voice of someone who has lost it, with their consent. Scammers use it to make a phone call sound like a relative or a manager. Agreeing a family code word is a simple protection, because a cloned voice doesn't know it. Chapter 3.7 introduces voice cloning, and Book 6 covers the scams.
+A Video Overview is a short narrated explainer video that Gemini Notebook creates from your sources, using images, diagrams, and quotations to make abstract ideas easier to follow. Formats and daily limits depend on your plan, device, and language. Like an Audio Overview, it retells your sources, so check any claim that surprises you, and cite the original sources rather than the overview. Chapter 3.6 shows you how to create one.
+
+### Voice Match
+
+Voice Match teaches Gemini to recognize your voice. On your phone, Gemini responds to "Hey Google" only after you set up Voice Match. On shared Google speakers and displays, Voice Match lets Gemini give each household member their own calendar and reminders, and without it, anyone can ask the speaker about the account it's set up with. Chapters 1.1 and 1.12 cover Voice Match.
 
 ## W
 
-### Web search
+### Workspace Studio
 
-Web search is an assistant feature that searches the internet, places the results in the context window, and writes an answer from them, usually with links to its sources. An assistant that isn't searching answers from training, which may be out of date, so turn web search on for anything recent or changeable. Search results are placed in the context for that chat only and don't change the model. Chapter 1.7 compares answers with search off and on, and Chapter 4.1 shows you how to research with it.
+Workspace Studio is the Google Workspace tool for building agents that carry out a fixed sequence of steps across Workspace apps whenever something happens, such as saving an emailed order form to Drive, logging it in Sheets, and posting a summary in Chat. Each agent has a starter, steps, and variables that pass information between steps. Workspace Studio needs a work or school account, and your administrator decides who can use it. Chapter 2.9 shows you how to build and test an agent.
